@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-10-10",
-    "total_records": 305,
-    "records_with_issues": 17,
-    "pct_with_doi": 96.1
-  },
-  {
     "date": "2026-10-11",
     "total_records": 307,
     "records_with_issues": 15,
@@ -308,6 +302,12 @@
   {
     "date": "2026-11-30",
     "total_records": 315,
+    "records_with_issues": 19,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-01",
+    "total_records": 313,
     "records_with_issues": 19,
     "pct_with_doi": 96.2
   }
