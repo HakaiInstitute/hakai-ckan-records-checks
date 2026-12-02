@@ -93,5 +93,10 @@
     "version": "check-ROR",
     "title": "check-ROR",
     "aliases": []
+  },
+  {
+    "version": "add-blacklist-records",
+    "title": "add-blacklist-records",
+    "aliases": []
   }
 ]
