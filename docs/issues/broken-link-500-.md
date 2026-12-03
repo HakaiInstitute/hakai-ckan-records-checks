@@ -16,9 +16,9 @@ This page present the list of all the records associated with the issue: **Broke
   </thead>
   <tbody>
     <tr>
-      <td>2026-06-26</td>
-      <td>Ancestral sea gardens supported human settlements for at least 3800 years on the Northwest Coast of North America</td>
-      <td>Broken link (500): https://doi.org/10.3389/feart.2022.988111</td>
+      <td>2026-09-24</td>
+      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), Central Coast, British Columbia, Canada</td>
+      <td>Broken link (500): https://doi.org/10.5281/zenodo.8323070</td>
     </tr>
   </tbody>
 </table>
