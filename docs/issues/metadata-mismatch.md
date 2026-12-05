@@ -16,14 +16,9 @@ This page present the list of all the records associated with the issue: **Metad
   </thead>
   <tbody>
     <tr>
-      <td>2026-06-26</td>
-      <td>Extent of Canopy-Forming Kelps, Derived from World View-2, Central Coast, Central Coast, British Columbia</td>
-      <td>Metadata mismatch: author 'Hakai Geospatial' in CKAN record not found in DataCite</td>
-    </tr>
-    <tr>
-      <td>2026-06-26</td>
-      <td>Extent of Canopy-Forming Kelps, Derived from World View-2, Central Coast, Central Coast, British Columbia</td>
-      <td>Metadata mismatch: creator 'Hakai Institute' in DataCite not found in CKAN record</td>
+      <td>2026-05-28</td>
+      <td>Knight Inlet Multibeam Bathymetry Survey</td>
+      <td>Metadata mismatch: related identifier 'https://drive.google.com/file/d/1p5WsEEh8WZDPE2lqr98rafZoB55yP-JZ/view?usp=drive_link' (HasMetadata) in DataCite not found in CKAN</td>
     </tr>
   </tbody>
 </table>
