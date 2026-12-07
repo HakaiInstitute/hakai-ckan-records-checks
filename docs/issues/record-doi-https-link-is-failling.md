@@ -16,9 +16,9 @@ This page present the list of all the records associated with the issue: **Recor
   </thead>
   <tbody>
     <tr>
-      <td>2025-05-08</td>
-      <td>Calliarthron 2023 Experiment - Environmental Data</td>
-      <td>Record DOI HTTPS link is failling: https://doi.org/10.21966/7nwn-bj60 status_code=502</td>
+      <td>2026-09-24</td>
+      <td>Eelgrass (Z. marina) extent at Gulf Islands National Park Reserve eelgrass monitoring sites (2024)</td>
+      <td>Record DOI HTTPS link is failling: https://doi.org/10.21966/x3jm-p494 status_code=502</td>
     </tr>
   </tbody>
 </table>
