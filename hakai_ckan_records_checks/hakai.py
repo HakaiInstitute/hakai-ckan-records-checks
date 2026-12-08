@@ -3,7 +3,7 @@ import functools
 import json
 import os
 import re
-from datetime import date
+from datetime import date, datetime, timezone
 
 import pandas as pd
 import requests
@@ -15,6 +15,8 @@ ORGANIZATIONS = [
 DOI_CODE_FORMAT = r"https\:\/\/doi\.org"
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
 GITHUB_REPO_URL_RE = re.compile(r"^https?://github\.com/([^/]+)/([^/]+?)(?:/.*)?$")
+# Repository-root URLs only (no /releases/..., /blob/..., etc.); used for the 404 grace period
+GITHUB_REPO_ROOT_URL_RE = re.compile(r"^https?://github\.com/[^/]+/[^/]+/?$")
 ERDDAP_RESOURCE_URL_RE = re.compile(r"^(https?://[^/]+/erddap)/(?:tabledap|griddap|info)/([^./]+)")
 _github_session = requests.Session()
 _erddap_session = requests.Session()
@@ -80,18 +82,39 @@ def _get_latest_github_release_date(owner, repo):
         return None
 
 
+def _erddap_json(url):
+    """GET an ERDDAP .json response, or None if the request fails or is not a 200."""
+    response = _erddap_session.get(url, timeout=60)
+    return response.json() if response.status_code == 200 else None
+
+
 @functools.cache
 def _get_erddap_last_data_date(erddap_base, dataset_id):
-    """Fetch the date of the most recent 'time' data point in an ERDDAP tabledap dataset, or None if unavailable."""
+    """Fetch the date of the most recent 'time' value in an ERDDAP dataset, or None if unavailable.
+
+    The dataset's shared metadata page (/info/<id>/index.json) is used to detect the dataset type:
+    grid datasets (griddap) have 'dimension' rows, table datasets (tabledap) do not.
+    """
     try:
-        response = _erddap_session.get(
-            f'{erddap_base}/tabledap/{dataset_id}.json?time&orderByMax(%22time%22)',
-            timeout=60,
-        )
-        if response.status_code != 200:
+        info = _erddap_json(f"{erddap_base}/info/{dataset_id}/index.json")
+        if info is None:
             return None
-        return date.fromisoformat(response.json()["table"]["rows"][0][0][:10])
-    except (requests.exceptions.RequestException, KeyError, IndexError, ValueError):
+        columns = info["table"]["columnNames"]
+        rows = [dict(zip(columns, row)) for row in info["table"]["rows"]]
+
+        if any(row["Row Type"] == "dimension" for row in rows):
+            # Grid dataset: the time dimension's actual_range is in seconds since 1970-01-01
+            for row in rows:
+                if row["Variable Name"] == "time" and row["Attribute Name"] == "actual_range":
+                    latest = max(float(v) for v in str(row["Value"]).split(","))
+                    return datetime.fromtimestamp(latest, tz=timezone.utc).date()
+            data = _erddap_json(f"{erddap_base}/griddap/{dataset_id}.json?time%5B(last)%5D")
+        else:
+            data = _erddap_json(f'{erddap_base}/tabledap/{dataset_id}.json?time&orderByMax(%22time%22)')
+        if data is None:
+            return None
+        return date.fromisoformat(data["table"]["rows"][0][0][:10])
+    except (requests.exceptions.RequestException, KeyError, IndexError, ValueError, OverflowError):
         return None
 
 
@@ -267,16 +290,16 @@ def test_record_requirements(record) -> pd.DataFrame:
         except requests.exceptions.Timeout:
             status_code = "timeout"
         accepted = {200, 201, 401, 403, 418, 503}
-        if (not published_over_6_months) and is_github_repo_url:
+        if (not published_over_6_months) and GITHUB_REPO_ROOT_URL_RE.match(resource["url"]):
             accepted.add(404)
         _test(
             status_code in accepted,
             f"Invalid Resource URL: {resource['url']} returned status_code={status_code}",
         )
         if is_github_repo_url:
-            is_hakai_org_repo = resource["url"].startswith("https://github.com/HakaiInstitute/")
+            is_hakai_org_repo = resource["url"].lower().startswith("https://github.com/hakaiinstitute/")
             _test(
-                resource["url"].lower().startswith("https://github.com/hakaiinstitute/"),
+                is_hakai_org_repo,
                 f"Resource GitHub repository is not under the HakaiInstitute organization: {resource['url']}",
             )
             if is_hakai_org_repo and reference_date and not is_related_work_url:
