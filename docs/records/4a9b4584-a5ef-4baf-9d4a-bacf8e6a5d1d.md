@@ -18,9 +18,9 @@ hide:
   
 </div>
 
-| Issue                                                                                                                                                                                |
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ERDDAP last data point year (2023) is later than the metadata Data Reference Date year(s) ([2022]): https://catalogue.hakai.org/erddap/tabledap/HakaiRiversInletMooringResearch.html |
+| Issue                                                                                                                                                                                               |
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ERDDAP data date mismatch: last data point year 2023 is later than the metadata Data Reference Date year(s) [2022] https://catalogue.hakai.org/erddap/tabledap/HakaiRiversInletMooringResearch.html |
 
 <script>
    document.addEventListener("DOMContentLoaded", function() {
