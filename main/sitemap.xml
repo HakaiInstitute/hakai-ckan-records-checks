@@ -61,7 +61,59 @@
          <lastmod>2026-12-08</lastmod>
     </url>
     <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/erddap-dataset-has-data-through-2025-11-21-but-the-record-has-no-data-reference-date-publication-or-revision-/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/erddap-last-data-point-year-2023-is-later-than-the-metadata-data-reference-date-year-s-2022-/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/erddap-last-data-point-year-2025-is-later-than-the-metadata-data-reference-date-year-s-2024-/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/erddap-last-data-point-year-2026-is-later-than-the-metadata-data-reference-date-year-s-2024-/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
          <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/failed-to-retrieve-doi-from-datacite-404-the-resource-you-are-looking-for-doesnt-exist/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2019-02-21-is-not-in-the-same-year-as-the-data-reference-date-publication/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2022-09-02-is-not-in-the-same-year-as-the-data-reference-date-publication/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2022-09-02-is-not-in-the-same-year-as-the-data-reference-date-revision/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2023-08-28-is-not-in-the-same-year-as-the-data-reference-date-publication/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2023-10-05-is-not-in-the-same-year-as-the-data-reference-date-publication/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2023-11-21-is-not-in-the-same-year-as-the-data-reference-date-publication/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2024-01-18-is-not-in-the-same-year-as-the-data-reference-date-revision/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2025-03-28-is-not-in-the-same-year-as-the-data-reference-date-revision/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/github-release-date-2026-09-03-is-not-in-the-same-year-as-the-data-reference-date-publication/</loc>
          <lastmod>2026-12-08</lastmod>
     </url>
     <url>
@@ -114,6 +166,10 @@
     </url>
     <url>
          <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/resource-github-repository-is-not-under-the-hakaiinstitute-organization/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/issues/resource-is-also-listed-as-a-related-work/</loc>
          <lastmod>2026-12-08</lastmod>
     </url>
     <url>
@@ -462,6 +518,10 @@
     </url>
     <url>
          <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/records/39818579-9692-4256-9810-d8b80e9821aa/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/records/3988f8e8-36ea-4cda-9bd9-a03157116ef5/</loc>
          <lastmod>2026-12-08</lastmod>
     </url>
     <url>
@@ -882,6 +942,10 @@
     </url>
     <url>
          <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/records/8bcf556e-26e2-41d4-af2c-2192c0426523/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://hakaiinstitute.github.io/hakai-ckan-records-checks/main/records/8c203d62-dc7a-4ee0-80de-97242b744cb1/</loc>
          <lastmod>2026-12-08</lastmod>
     </url>
     <url>
