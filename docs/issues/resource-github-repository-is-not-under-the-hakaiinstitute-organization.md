@@ -16,9 +16,14 @@ This page present the list of all the records associated with the issue: **Resou
   </thead>
   <tbody>
     <tr>
-      <td>2026-10-05</td>
-      <td>Data for Paper: Detection differences between eDNA and mid-water trawls are driven by fish biomass and habitat preferences</td>
-      <td>Resource GitHub repository is not under the HakaiInstitute organization: https://github.com/hakaiInstitute/trawl_eDNA_methods</td>
+      <td>2026-08-19</td>
+      <td>Rocky Subtidal Fish and Invertebrate Community Surveys from the Central Coast of BC</td>
+      <td>Resource GitHub repository is not under the HakaiInstitute organization: http://github.com/HakaiInstitute/rocky-subtidal-fish-invertebrate/releases/latest</td>
+    </tr>
+    <tr>
+      <td>2026-06-08</td>
+      <td>Sea surface temperature data in False Creek, British Columbia</td>
+      <td>Resource GitHub repository is not under the HakaiInstitute organization: http://github.com/HakaiInstitute/bioblitz-2022-false-creek-sensor-data/releases/latest</td>
     </tr>
   </tbody>
 </table>

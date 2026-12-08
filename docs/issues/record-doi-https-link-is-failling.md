@@ -16,9 +16,9 @@ This page present the list of all the records associated with the issue: **Recor
   </thead>
   <tbody>
     <tr>
-      <td>2026-07-17</td>
-      <td>Water Level and Weather Station Time Series, Pruth Bay, Kwakshua Channel, Central Coast, BC, Canada (Provisional)</td>
-      <td>Record DOI HTTPS link is failling: https://doi.org/10.21966/8d4w-sr07 status_code=502</td>
+      <td>2026-06-22</td>
+      <td>Seawater Carbon Dioxide (CO2) Content from the Burke-o-Lator pCO2/TCO2 Analyzer located at Bamfield Marine Sciences Centre, Bamfield, BC, Canada (Provisional)</td>
+      <td>Record DOI HTTPS link is failling: https://doi.org/10.21966/65d8-k051 status_code=502</td>
     </tr>
   </tbody>
 </table>
