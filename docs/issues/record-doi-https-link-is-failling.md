@@ -16,9 +16,9 @@ This page present the list of all the records associated with the issue: **Recor
   </thead>
   <tbody>
     <tr>
-      <td>2026-09-24</td>
-      <td>Eelgrass (Z. marina) extent at Gulf Islands National Park Reserve eelgrass monitoring sites (2024)</td>
-      <td>Record DOI HTTPS link is failling: https://doi.org/10.21966/x3jm-p494 status_code=502</td>
+      <td>2026-07-17</td>
+      <td>Water Level and Weather Station Time Series, Pruth Bay, Kwakshua Channel, Central Coast, BC, Canada (Provisional)</td>
+      <td>Record DOI HTTPS link is failling: https://doi.org/10.21966/8d4w-sr07 status_code=502</td>
     </tr>
   </tbody>
 </table>
