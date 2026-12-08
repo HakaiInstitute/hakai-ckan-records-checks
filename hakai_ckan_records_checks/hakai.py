@@ -307,8 +307,11 @@ def test_record_requirements(record) -> pd.DataFrame:
                 if release_date is not None:
                     _test(
                         release_date.year == reference_date.year,
-                        f"GitHub release date ({release_date.isoformat()}) is not in the same year as the "
-                        f"data reference date ({reference_date_label}: {reference_date.isoformat()}): {resource['url']}",
+                        # Everything before the first ':' is the issue category shown in the summary
+                        # chart, so keep it constant and put the variable details after it.
+                        f"GitHub release date mismatch: latest release {release_date.isoformat()} is not in the "
+                        f"same year as the data reference date ({reference_date_label} "
+                        f"{reference_date.isoformat()}) {resource['url']}",
                     )
 
         erddap_match = ERDDAP_RESOURCE_URL_RE.match(resource["url"])
@@ -317,14 +320,14 @@ def test_record_requirements(record) -> pd.DataFrame:
             if last_data_date is not None:
                 _test(
                     bool(reference_years),
-                    f"ERDDAP dataset has data through {last_data_date.isoformat()} but the record has no "
-                    f"Data Reference Date (Publication or Revision): {resource['url']}",
+                    f"ERDDAP data date mismatch: dataset has data through {last_data_date.isoformat()} but the "
+                    f"record has no Data Reference Date (Publication or Revision) {resource['url']}",
                 )
                 if reference_years:
                     _test(
                         last_data_date.year <= max(reference_years),
-                        f"ERDDAP last data point year ({last_data_date.year}) is later than the metadata "
-                        f"Data Reference Date year(s) ({sorted(reference_years)}): {resource['url']}",
+                        f"ERDDAP data date mismatch: last data point year {last_data_date.year} is later than "
+                        f"the metadata Data Reference Date year(s) {sorted(reference_years)} {resource['url']}",
                     )
 
     # Spatial
