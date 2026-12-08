@@ -18,9 +18,9 @@ hide:
   
 </div>
 
-| Issue                                                                                 |
-|:--------------------------------------------------------------------------------------|
-| Record DOI HTTPS link is failling: https://doi.org/10.21966/e4b8-vp48 status_code=502 |
+| Issue                                                                                                    |
+|:---------------------------------------------------------------------------------------------------------|
+| Broken link (500): https://drive.google.com/file/d/1MT2v_uv78afJP5z_LHi1GU52BqwkO4ms/view?usp=drive_link |
 
 <script>
    document.addEventListener("DOMContentLoaded", function() {

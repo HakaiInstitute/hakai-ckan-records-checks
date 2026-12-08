@@ -18,6 +18,7 @@ GITHUB_REPO_URL_RE = re.compile(r"^https?://github\.com/([^/]+)/([^/]+?)(?:/.*)?
 ERDDAP_RESOURCE_URL_RE = re.compile(r"^(https?://[^/]+/erddap)/(?:tabledap|griddap|info)/([^./]+)")
 _github_session = requests.Session()
 _erddap_session = requests.Session()
+TOMBSTONE_TITLE_PREFIX = "Data record does not exist anymore:"
 
 _SKIP_URL_PREFIXES = (
     "https://cioos.ca/translation_method",
@@ -104,6 +105,9 @@ def test_record_requirements(record) -> pd.DataFrame:
     results = []
     logger.debug("Review Record {}", record["id"])
 
+    if (record.get("title") or "").startswith(TOMBSTONE_TITLE_PREFIX):
+        return results
+
     # Organization
     _test("organization" in record, "No organization")
     _test(
@@ -127,9 +131,10 @@ def test_record_requirements(record) -> pd.DataFrame:
     citation = json.loads(record["citation"]["en"].replace('\\"', '"'))
     version = citation[0].get("version")
     is_tentative = (record.get("progress") or "").lower() == "tentative"
+    is_collection = (record.get("resource-type") or "").lower() == "collection"
     if is_tentative:
         _test(not version, "Tentative dataset should not have a version")
-    else:
+    elif not is_collection:
         _test(version, "No version")
         if record.get("version"):
             _test(
@@ -143,7 +148,7 @@ def test_record_requirements(record) -> pd.DataFrame:
         for item in record.get("unique-resource-identifier-full", [])
         if "doi.org" in item.get("code", "")
     ]
-    if not is_tentative:
+    if not is_tentative and not is_collection:
         _test(dois, "No DOI defined")
     if dois:
         _test(
@@ -271,7 +276,7 @@ def test_record_requirements(record) -> pd.DataFrame:
         if is_github_repo_url:
             is_hakai_org_repo = resource["url"].startswith("https://github.com/HakaiInstitute/")
             _test(
-                is_hakai_org_repo,
+                resource["url"].lower().startswith("https://github.com/hakaiinstitute/"),
                 f"Resource GitHub repository is not under the HakaiInstitute organization: {resource['url']}",
             )
             if is_hakai_org_repo and reference_date and not is_related_work_url:
