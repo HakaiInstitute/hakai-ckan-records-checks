@@ -77,33 +77,18 @@ This page present the list of all the records associated with the issue: **Metad
     </tr>
     <tr>
       <td>2026-12-07</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2022), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: license CKAN='CC-BY-4.0' | DataCite='none'</td>
-    </tr>
-    <tr>
-      <td>2026-12-07</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2020-2022), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: license CKAN='CC-BY-4.0' | DataCite='none'</td>
+      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2023), Central Coast, British Columbia, Canada</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/kqzp-f639' (Continues) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-07</td>
       <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2023), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: license CKAN='CC-BY-4.0' | DataCite='none'</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/w08z-zk15' (IsContinuedBy) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-03</td>
       <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), North Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: license CKAN='CC-BY-4.0' | DataCite='none'</td>
-    </tr>
-    <tr>
-      <td>2026-12-03</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2025), North Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: license CKAN='CC-BY-4.0' | DataCite='none'</td>
-    </tr>
-    <tr>
-      <td>2026-12-03</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), North Vancouver Island, British Columbia, Canada</td>
-      <td>Metadata mismatch: license CKAN='CC-BY-4.0' | DataCite='none'</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/nwg7-fe05' (IsContinuedBy) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-02</td>
@@ -114,16 +99,6 @@ This page present the list of all the records associated with the issue: **Metad
       <td>2026-12-02</td>
       <td>Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout Coastal BC (Research)</td>
       <td>Metadata mismatch: related work '10.21966/n0h9-cq15' in CKAN not found in DataCite</td>
-    </tr>
-    <tr>
-      <td>2026-09-24</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: license CKAN='CC-BY-4.0' | DataCite='none'</td>
-    </tr>
-    <tr>
-      <td>2026-09-24</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2020), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: license CKAN='CC-BY-4.0' | DataCite='none'</td>
     </tr>
   </tbody>
 </table>

@@ -16,9 +16,9 @@ This page present the list of all the records associated with the issue: **Broke
   </thead>
   <tbody>
     <tr>
-      <td>2026-07-28</td>
-      <td>LiDAR-based Ecosystem Classification for Calvert Island</td>
-      <td>Broken link (connection error): https://www2.gov.bc.ca/gov/content/data/geographic-data-services/topographic-data/freshwater</td>
+      <td>2026-12-04</td>
+      <td>Data record does not exist anymore: Bathymetric Substrate Survey of the Hoeya Sill - 2023</td>
+      <td>Broken link (connection error): https://doi.org/10.21966/h9x2-t918</td>
     </tr>
   </tbody>
 </table>
