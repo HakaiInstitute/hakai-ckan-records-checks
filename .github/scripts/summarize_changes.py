@@ -15,10 +15,6 @@ import csv
 from collections import Counter
 from pathlib import Path
 
-CATALOGUE_URL = "https://catalogue.hakai.org/dataset/"
-# GitHub issue bodies are capped at 65,536 characters; keep long lists short.
-MAX_LISTED = 40
-
 
 def read_rows(path: Path):
     if not path.exists():
@@ -28,58 +24,38 @@ def read_rows(path: Path):
 
 
 def category(message: str) -> str:
-    """Issue category, same grouping the dashboard chart uses (text before the first ':')."""
+    """Issue type, same grouping the dashboard chart uses (text before the first ':')."""
     return message.split(":")[0]
 
 
-def code(text: str) -> str:
-    """Inline code span. Also stops '@names' inside issue messages from notifying anyone."""
-    return "`" + text.replace("`", "'").replace("\n", " ") + "`"
+def cell(text: str) -> str:
+    """Make text safe for a table cell; a zero-width space stops '@names' from notifying anyone."""
+    return text.replace("|", "/").replace("\n", " ").replace("@", "@​")
 
 
 def delta(old: int, new: int) -> str:
     return f"{new - old:+d}" if new != old else "0"
 
 
-def record_link(record_id: str, titles: dict, names: dict) -> str:
-    title = titles.get(record_id) or record_id
-    name = names.get(record_id)
-    title = title.replace("[", "(").replace("]", ")")
-    return f"[{title}]({CATALOGUE_URL}{name})" if name else title
-
-
-def issue_lines(pairs, titles, names):
-    lines = [
-        f"- {record_link(record_id, titles, names)}: {code(message)}"
-        for record_id, message in sorted(pairs, key=lambda p: (titles.get(p[0], p[0]), p[1]))
-    ]
-    if len(lines) > MAX_LISTED:
-        extra = len(lines) - MAX_LISTED
-        lines = lines[:MAX_LISTED] + [f"- … and {extra} more (see the dashboard for the full list)"]
-    return lines
-
-
-def outstanding_table(counts: Counter) -> list:
-    """Table of current issue counts by type (empty list if there are no issues)."""
-    if not counts:
-        return ["No issues found."]
-    rows = ["### Outstanding issues by type", "", "| Issue type | Issues |", "|:--|--:|"]
-    rows += [f"| {c.replace('|', '/')} | {n} |" for c, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
-    return rows + [""]
+def type_change(old: int, new: int) -> str:
+    """How one issue type changed since the last run."""
+    if old == 0:
+        return f"new (+{new})"
+    return delta(old, new) if new != old else "unchanged"
 
 
 def build_summary(previous_dir: Path, current_dir: Path, dashboard_url: str, run_url: str, mentions: str) -> str:
     old_issues = read_rows(previous_dir / "issues_list.csv")
-    new_issues = read_rows(current_dir / "issues_list.csv") or []
     old_catalog = read_rows(previous_dir / "catalog_summary.csv")
+    new_issues = read_rows(current_dir / "issues_list.csv") or []
     new_catalog = read_rows(current_dir / "catalog_summary.csv") or []
+    has_previous = old_issues is not None and old_catalog is not None
 
-    titles, names = {}, {}
-    for row in (old_catalog or []) + new_catalog:  # new rows win, so current titles are used
-        titles[row["id"]] = row.get("title", "")
-        names[row["id"]] = row.get("name", "")
-
+    # An issue is a (record, message) pair; the same pair repeated in the CSV counts once.
     new_pairs = {(r["record_id"], r["message"]) for r in new_issues}
+    new_with_issues = {rid for rid, _ in new_pairs}
+    new_counts = Counter(category(m) for _, m in new_pairs)
+
     out = []
     if mentions:
         out += [mentions, ""]
@@ -93,7 +69,6 @@ def build_summary(previous_dir: Path, current_dir: Path, dashboard_url: str, run
         out.append(f"**Workflow run:** {run_url}")
     out.append("")
 
-    new_with_issues = {rid for rid, _ in new_pairs}
     # High-level statement, always included so the issue is never empty even when nothing changed.
     total = len(new_catalog)
     pct = f" ({len(new_with_issues) / total:.0%})" if total else ""
@@ -103,70 +78,50 @@ def build_summary(previous_dir: Path, current_dir: Path, dashboard_url: str, run
         "",
     ]
 
-    new_counts = Counter(category(m) for _, m in new_pairs)
-    if old_issues is None or old_catalog is None:
+    if not has_previous:
         out += ["No previous results were found to compare against, so this is a snapshot of the current state.", ""]
-        out += outstanding_table(new_counts)
+        if new_counts:
+            out += ["### Issues by type", "", "| Issue type | Issues |", "|:--|--:|"]
+            out += [f"| {cell(c)} | {n} |" for c, n in sorted(new_counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+        else:
+            out.append("No issues found.")
         return "\n".join(out).rstrip() + "\n"
 
     old_pairs = {(r["record_id"], r["message"]) for r in old_issues}
     old_with_issues = {rid for rid, _ in old_pairs}
-    added = new_pairs - old_pairs
-    resolved = old_pairs - new_pairs
-
-    old_ids = {r["id"] for r in old_catalog}
-    new_ids = {r["id"] for r in new_catalog}
-    added_records = new_ids - old_ids
-    removed_records = old_ids - new_ids
+    old_counts = Counter(category(m) for _, m in old_pairs)
+    old_total = len(old_catalog)
 
     out += [
-        "### Summary since the last run",
+        "### Totals compared with the last run",
         "",
         "| | Previous | Now | Change |",
         "|:--|--:|--:|--:|",
-        f"| Records in the catalogue | {len(old_ids)} | {len(new_ids)} | {delta(len(old_ids), len(new_ids))} |",
+        f"| Records in the catalogue | {old_total} | {total} | {delta(old_total, total)} |",
         f"| Records with issues | {len(old_with_issues)} | {len(new_with_issues)} "
         f"| {delta(len(old_with_issues), len(new_with_issues))} |",
         f"| Total issues | {len(old_pairs)} | {len(new_pairs)} | {delta(len(old_pairs), len(new_pairs))} |",
         "",
     ]
 
-    if not (added or resolved or added_records or removed_records):
-        still = " The issues below are still outstanding." if new_counts else ""
-        out += [f"No changes since the last run.{still}", ""]
-        out += outstanding_table(new_counts)
-        return "\n".join(out).rstrip() + "\n"
-
-    old_counts = Counter(category(m) for _, m in old_pairs)
-    changed = sorted(
-        (c for c in old_counts.keys() | new_counts.keys() if old_counts[c] != new_counts[c]),
-        key=lambda c: (-(abs(new_counts[c] - old_counts[c])), c),
-    )
-    if changed:
+    if new_counts:
+        # Only issue types that are still reported; each one shows how it changed since the last run.
         out += [
-            "### Changes by issue type",
+            "### Issues by type",
             "",
             "| Issue type | Previous | Now | Change |",
-            "|:--|--:|--:|--:|",
+            "|:--|--:|--:|:--|",
         ]
         out += [
-            f"| {c.replace('|', '/')} | {old_counts[c]} | {new_counts[c]} | {delta(old_counts[c], new_counts[c])} |"
-            for c in changed
+            f"| {cell(c)} | {old_counts[c]} | {n} | {type_change(old_counts[c], n)} |"
+            for c, n in sorted(new_counts.items(), key=lambda kv: (-kv[1], kv[0]))
         ]
         out.append("")
+    else:
+        out += ["No issues found.", ""]
 
-    if added:
-        out += [f"### New issues ({len(added)})", ""] + issue_lines(added, titles, names) + [""]
-    if resolved:
-        out += [f"### Resolved issues ({len(resolved)})", ""] + issue_lines(resolved, titles, names) + [""]
-    if added_records:
-        out += [f"### Records added to the catalogue ({len(added_records)})", ""]
-        out += [f"- {record_link(r, titles, names)}" for r in sorted(added_records, key=lambda r: titles.get(r, r))]
-        out.append("")
-    if removed_records:
-        out += [f"### Records removed from the catalogue ({len(removed_records)})", ""]
-        out += [f"- {titles.get(r) or r}" for r in sorted(removed_records, key=lambda r: titles.get(r, r))]
-        out.append("")
+    if (total, new_pairs) == (old_total, old_pairs):
+        out.append("No changes since the last run.")
 
     return "\n".join(out).rstrip() + "\n"
 
