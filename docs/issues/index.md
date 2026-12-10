@@ -12,7 +12,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
 <script>
 (function waitForPlotly() {
   if (typeof Plotly !== 'undefined') {
-    var fig = {"data": [{"hovertemplate": "Number of Records with Issue=%{text}<br>message=%{y}<extra></extra>", "legendgroup": "", "marker": {"color": "#AA2026", "pattern": {"shape": ""}}, "name": "", "orientation": "h", "showlegend": false, "text": [1.0, 1.0, 1.0, 1.0, 2.0, 3.0, 3.0, 5.0, 7.0, 9.0, 13.0], "textposition": "outside", "x": [1, 1, 1, 1, 2, 3, 3, 5, 7, 9, 13], "xaxis": "x", "y": ["Broken link (connection error)", "Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.", "Resource is also listed as a Related Work", "No funder", "Resource GitHub repository is not under the HakaiInstitute organization", "Broken link (404)", "Broken link (202)", "ERDDAP data date mismatch", "Invalid Resource URL", "Metadata mismatch", "GitHub release date mismatch"], "yaxis": "y", "type": "bar", "cliponaxis": false}], "layout": {"template": {"data": {"scatter": [{"type": "scatter"}]}}, "xaxis": {"anchor": "y", "domain": [0.0, 1.0], "title": {"text": "Number of Records with Issue"}, "tickformat": "d"}, "yaxis": {"anchor": "x", "domain": [0.0, 1.0], "title": {}, "tickfont": {"size": 10}, "linecolor": "black", "automargin": true}, "legend": {"tracegroupgap": 0}, "margin": {"t": 20, "l": 0, "r": 60, "b": 40}, "barmode": "relative", "plot_bgcolor": "rgba(0,0,0,0)", "paper_bgcolor": "rgba(0,0,0,0)", "showlegend": false}};
+    var fig = {"data": [{"hovertemplate": "Number of Records with Issue=%{text}<br>message=%{y}<extra></extra>", "legendgroup": "", "marker": {"color": "#AA2026", "pattern": {"shape": ""}}, "name": "", "orientation": "h", "showlegend": false, "text": [1.0, 1.0, 1.0, 1.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 8.0, 13.0], "textposition": "outside", "x": [1, 1, 1, 1, 1, 2, 3, 4, 5, 6, 8, 13], "xaxis": "x", "y": ["Broken link (502)", "Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.", "Record DOI HTTPS link is failling", "No funder", "Resource is also listed as a Related Work", "Resource GitHub repository is not under the HakaiInstitute organization", "Broken link (202)", "Broken link (404)", "ERDDAP data date mismatch", "Invalid Resource URL", "Metadata mismatch", "GitHub release date mismatch"], "yaxis": "y", "type": "bar", "cliponaxis": false}], "layout": {"template": {"data": {"scatter": [{"type": "scatter"}]}}, "xaxis": {"anchor": "y", "domain": [0.0, 1.0], "title": {"text": "Number of Records with Issue"}, "tickformat": "d"}, "yaxis": {"anchor": "x", "domain": [0.0, 1.0], "title": {}, "tickfont": {"size": 10}, "linecolor": "black", "automargin": true}, "legend": {"tracegroupgap": 0}, "margin": {"t": 20, "l": 0, "r": 60, "b": 40}, "barmode": "relative", "plot_bgcolor": "rgba(0,0,0,0)", "paper_bgcolor": "rgba(0,0,0,0)", "showlegend": false}};
     var el = document.getElementById('issue-distribution-chart');
     Plotly.newPlot(el, fig.data, fig.layout, {responsive: true}).then(function() {
       el.on('plotly_click', function(data) {
@@ -41,18 +41,18 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
   </thead>
   <tbody>
     <tr>
-      <th>318</th>
+      <th>317</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_5843a289-2c88-4253-bed8-25b5b58b1d79'>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2022), Central Coast, British Columbia, Canada</a></td>
       <td>2026-12-07</td>
-      <td>2026-12-07</td>
+      <td>2026-12-08</td>
       <td></td>
     </tr>
     <tr>
-      <th>317</th>
+      <th>316</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_c34dba66-59dd-4687-b21a-47f7fd230c72'>Data record does not exist anymore: Bathymetric Substrate Survey of the Hoeya Sill - 2023</a></td>
       <td>2026-12-04</td>
       <td>2026-12-04</td>
-      <td><a title='218d7bf5-8f01-4ee2-b0d2-e2dbd81594a9' href='../records/218d7bf5-8f01-4ee2-b0d2-e2dbd81594a9'>2</a></td>
+      <td><a title='218d7bf5-8f01-4ee2-b0d2-e2dbd81594a9' href='../records/218d7bf5-8f01-4ee2-b0d2-e2dbd81594a9'>1</a></td>
     </tr>
     <tr>
       <th>314</th>
@@ -65,29 +65,22 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>315</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_78686602-1aa9-4246-8a24-915471fe4255'>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2025), North Coast, British Columbia, Canada</a></td>
       <td>2026-12-03</td>
-      <td>2026-12-03</td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>316</th>
-      <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_f815a700-c943-4d6f-afeb-a4854ad10cfc'>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), North Vancouver Island, British Columbia, Canada</a></td>
-      <td>2026-12-03</td>
-      <td>2026-12-03</td>
+      <td>2026-12-08</td>
       <td></td>
     </tr>
     <tr>
       <th>313</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_0bdcc00f-973e-4831-a6e2-38e710574b26'>Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout Coastal BC (Research)</a></td>
       <td>2026-12-02</td>
-      <td>2026-12-02</td>
-      <td><a title='8c203d62-dc7a-4ee0-80de-97242b744cb1' href='../records/8c203d62-dc7a-4ee0-80de-97242b744cb1'>2</a></td>
+      <td>2026-12-08</td>
+      <td></td>
     </tr>
     <tr>
       <th>312</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_f102e1a1-3066-4c98-a71b-de8b534da4b4'>Seawater Carbon Dioxide (CO2) Content from the SuperCO2 System in the Pacific Ecosystem Autonomous Research Laboratory, Bamfield Marine Sciences Centre, BC, Canada (Research)</a></td>
       <td>2026-12-01</td>
       <td>2026-12-01</td>
-      <td></td>
+      <td><a title='33411961-e25f-4d7b-9574-5f32f216c74d' href='../records/33411961-e25f-4d7b-9574-5f32f216c74d'>1</a></td>
     </tr>
     <tr>
       <th>310</th>
@@ -192,7 +185,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_e5e61f93-db9b-48d0-b779-45e73fabfd0a'>High Resolution Coastal Carbon Monitoring in the Northeast Pacific</a></td>
       <td>2026-10-05</td>
       <td>2026-10-05</td>
-      <td></td>
+      <td><a title='098c52a1-6dde-4e64-8b27-5a34e40870e6' href='../records/098c52a1-6dde-4e64-8b27-5a34e40870e6'>1</a></td>
     </tr>
     <tr>
       <th>296</th>
@@ -307,14 +300,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>291</th>
+      <th>292</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_dfb93c87-300e-4843-91f9-7c51bc59422e'>BC Estuary Water Quality Monitoring Data - Little Qualicum River Estuary (Provisional)</a></td>
       <td>2026-09-11</td>
       <td>2026-09-23</td>
       <td></td>
     </tr>
     <tr>
-      <th>292</th>
+      <th>291</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_e9b72149-8cf1-4000-ae3e-6b29ad60b078'>BC Estuary Water Quality Monitoring Data - Malksope River Estuary (Provisional)</a></td>
       <td>2026-09-11</td>
       <td>2026-09-23</td>
@@ -338,7 +331,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>277</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_a787372d-e6f0-4128-bd08-7e9f5e667e1d'>Discrete water chemistry measurements of the carbon dioxide system, nutrients, and organic carbon in fresh and marine waters of the Northeast Pacific coast of North America</a></td>
       <td>2026-09-10</td>
-      <td>2026-10-09</td>
+      <td>2026-12-08</td>
       <td></td>
     </tr>
     <tr>
@@ -367,7 +360,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_940218ef-d7f8-4f3f-9e69-52150ecdbec5'>North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory</a></td>
       <td>2026-08-31</td>
       <td>2026-09-08</td>
-      <td></td>
+      <td><a title='bc1133da-5601-4f92-bc53-41be547c936b' href='../records/bc1133da-5601-4f92-bc53-41be547c936b'>3</a></td>
     </tr>
     <tr>
       <th>273</th>
@@ -569,7 +562,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>243</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_bafcd0eb-8249-471b-b93b-0797cfeea287'>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2020), Central Coast, British Columbia, Canada</a></td>
       <td>2026-03-30</td>
-      <td>2026-09-24</td>
+      <td>2026-12-08</td>
       <td></td>
     </tr>
     <tr>
@@ -674,8 +667,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>228</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_132cecdf-de8a-4b17-b610-0e2b3a343812'>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), North Coast, British Columbia, Canada</a></td>
       <td>2025-10-31</td>
-      <td>2026-12-03</td>
-      <td><a title='0272fd06-6ac8-48cd-80c9-b6e05f15be0f' href='../records/0272fd06-6ac8-48cd-80c9-b6e05f15be0f'>1</a></td>
+      <td>2026-12-08</td>
+      <td></td>
     </tr>
     <tr>
       <th>227</th>
@@ -709,22 +702,22 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>221</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_34a20547-cb60-4ecf-901b-f4ca52eae451'>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), Central Coast, British Columbia, Canada</a></td>
       <td>2025-10-06</td>
-      <td>2026-09-24</td>
+      <td>2026-12-08</td>
       <td></td>
     </tr>
     <tr>
       <th>222</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_e8343aa0-dbea-4267-9f78-662bec08d4bc'>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2020-2022), Central Coast, British Columbia, Canada</a></td>
       <td>2025-10-06</td>
-      <td>2026-12-07</td>
+      <td>2026-12-08</td>
       <td></td>
     </tr>
     <tr>
       <th>223</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_f7a867ce-0f18-43f6-8148-775235d800b6'>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2023), Central Coast, British Columbia, Canada</a></td>
       <td>2025-10-06</td>
-      <td>2026-12-07</td>
-      <td><a title='e67a81ba-0ac5-49bd-a1fe-02b98f79d8a7' href='../records/e67a81ba-0ac5-49bd-a1fe-02b98f79d8a7'>2</a></td>
+      <td>2026-12-08</td>
+      <td></td>
     </tr>
     <tr>
       <th>219</th>
@@ -1025,7 +1018,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_b8483c9e-81e6-4e1a-b09f-2d66f8fee9a2'>Spatial extent of surface canopy kelp (Nereocystis luetkeana) derived from fixed-wing surveys (2023), Denman Island to south Quadra Island, British Columbia, Canada</a></td>
       <td>2024-03-15</td>
       <td>2026-06-23</td>
-      <td></td>
+      <td><a title='abb0b617-3a3e-43ec-b62e-e2918bfc10aa' href='../records/abb0b617-3a3e-43ec-b62e-e2918bfc10aa'>2</a></td>
     </tr>
     <tr>
       <th>176</th>
@@ -1378,14 +1371,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>126</th>
+      <th>127</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_74f47ab6-a1ca-4aef-9115-cf2baaf87bef'>Dissolved and particulate organic carbon chemistry for freshwater and marine stations from 2014 through 2016 on Calvert and Hecate Islands, British Columbia, Canada</a></td>
       <td>2022-03-29</td>
       <td>2026-07-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>127</th>
+      <th>126</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_765d00bb-beec-486c-bd00-e27f972b7324'>Microbial activity and carbon fluxes in rainforest soil – Tsunami Hill, Calvert Island – June 2015 - April 2016</a></td>
       <td>2022-03-29</td>
       <td>2026-06-04</td>
@@ -1413,14 +1406,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>131</th>
+      <th>132</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_9e61819e-8385-41d2-a5c5-0e2f37c522ef'>LiDAR-based Ecosystem Classification for Calvert Island</a></td>
       <td>2022-03-29</td>
       <td>2026-07-28</td>
       <td></td>
     </tr>
     <tr>
-      <th>132</th>
+      <th>131</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_a242acd4-e3c7-46e0-8f43-f428fb824018'>Stage-Discharge Time Series - Calvert Island - Archived</a></td>
       <td>2022-03-29</td>
       <td>2026-06-15</td>
@@ -1567,14 +1560,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a title='017ab2c4-70ea-484a-ae6c-7d441d2ba19d' href='../records/017ab2c4-70ea-484a-ae6c-7d441d2ba19d'>2</a></td>
     </tr>
     <tr>
-      <th>100</th>
+      <th>101</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_7de69ca8-b3f3-4761-b441-dfc9e63b1fbc'>Rocky Intertidal RPAS Mapping Project - BC Central Coast - Canada</a></td>
       <td>2022-03-11</td>
       <td>2026-09-21</td>
       <td></td>
     </tr>
     <tr>
-      <th>101</th>
+      <th>100</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_7e0f0bbc-507a-4ca0-bafc-1cc3e56db028'>Hakai physical plan and utility lines – Calvert Island Field Station - 2006</a></td>
       <td>2022-03-11</td>
       <td>2026-06-15</td>
@@ -1854,14 +1847,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>44</th>
+      <th>45</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_17396d02-88ff-4240-837b-5d3a45e70ea0'>Water column CO2 system measurements collected during the 2016 National Oceanic and Atmospheric Administration West Coast Ocean Acidification survey (NOAA WCOA2016) from California to British Columbia</a></td>
       <td>2022-01-24</td>
       <td>2026-06-12</td>
       <td></td>
     </tr>
     <tr>
-      <th>45</th>
+      <th>44</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_1c9b7bcd-d3cc-4856-9428-df7abb2149f0'>Mobile Invertebrate Rocky Intertidal Surveys - BC Central Coast - 2016-2018</a></td>
       <td>2022-01-24</td>
       <td>2026-06-26</td>
@@ -1896,14 +1889,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>50</th>
+      <th>51</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_6c0697e9-7776-4d36-8219-b21ce72fbcc9'>Surface water CO2 parameters collected by Alaskan citizens around the northern Gulf of Alaska from April 2015 to August 2017. Version 1.0.</a></td>
       <td>2022-01-24</td>
       <td>2026-02-20</td>
       <td></td>
     </tr>
     <tr>
-      <th>51</th>
+      <th>50</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_6d779012-e236-4a03-b11a-a5915f0f4342'>Underway surface seawater and marine boundary layer observations made from the Alaska Marine Highway System M/V Columbia from October 2017 to October 2018</a></td>
       <td>2022-01-24</td>
       <td>2026-05-14</td>
@@ -2186,8 +2179,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>8</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_3732444b-7a97-4d9c-9f2e-2fc6f9618bae'>Nearshore substrates of the McMullin Group Islands - British Columbia - 2017</a></td>
       <td>2021-09-23</td>
-      <td>2026-05-25</td>
-      <td><a title='f409100d-95e4-4933-a927-fdf8d3b83204' href='../records/f409100d-95e4-4933-a927-fdf8d3b83204'>1</a></td>
+      <td>2026-12-08</td>
+      <td></td>
     </tr>
     <tr>
       <th>9</th>
@@ -2274,14 +2267,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>319</th>
+      <th>318</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_66fbb7f5-3644-471a-95ee-f8d3758e888b'>Mount Robson Aerial Photo and LiDAR Survey</a></td>
       <td></td>
       <td>2025-04-02</td>
       <td></td>
     </tr>
     <tr>
-      <th>320</th>
+      <th>319</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_a161a9c2-6d65-4a0a-aca0-97fe36e6aac9'>Late Pleistocene and early Holocene pollen data from northern Vancouver Island, Canada</a></td>
       <td></td>
       <td>2026-10-09</td>
@@ -2362,39 +2355,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>Metadata mismatch: creator 'Hakai Institute' in DataCite not found in CKAN record</td>
     </tr>
     <tr>
-      <td>2026-12-07</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2023), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/kqzp-f639' (Continues) in DataCite not found in CKAN</td>
-    </tr>
-    <tr>
-      <td>2026-12-07</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2023), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/w08z-zk15' (IsContinuedBy) in DataCite not found in CKAN</td>
-    </tr>
-    <tr>
-      <td>2026-12-04</td>
-      <td>Data record does not exist anymore: Bathymetric Substrate Survey of the Hoeya Sill - 2023</td>
-      <td>Broken link (connection error): https://doi.org/10.21966/h9x2-t918</td>
-    </tr>
-    <tr>
       <td>2026-12-04</td>
       <td>Data record does not exist anymore: Bathymetric Substrate Survey of the Hoeya Sill - 2023</td>
       <td>Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.: 10.21966/h9x2-t918</td>
     </tr>
     <tr>
-      <td>2026-12-03</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), North Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/nwg7-fe05' (IsContinuedBy) in DataCite not found in CKAN</td>
-    </tr>
-    <tr>
-      <td>2026-12-02</td>
-      <td>Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout Coastal BC (Research)</td>
-      <td>Metadata mismatch: related work '10.21966/j3j5-wt70' in CKAN not found in DataCite</td>
-    </tr>
-    <tr>
-      <td>2026-12-02</td>
-      <td>Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout Coastal BC (Research)</td>
-      <td>Metadata mismatch: related work '10.21966/n0h9-cq15' in CKAN not found in DataCite</td>
+      <td>2026-12-01</td>
+      <td>Seawater Carbon Dioxide (CO2) Content from the SuperCO2 System in the Pacific Ecosystem Autonomous Research Laboratory, Bamfield Marine Sciences Centre, BC, Canada (Research)</td>
+      <td>Record DOI HTTPS link is failling: https://doi.org/10.21966/cp9h-a911 status_code=502</td>
     </tr>
     <tr>
       <td>2026-11-26</td>
@@ -2462,6 +2430,11 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>No funder</td>
     </tr>
     <tr>
+      <td>2026-10-05</td>
+      <td>High Resolution Coastal Carbon Monitoring in the Northeast Pacific</td>
+      <td>Broken link (502): https://doi.org/10.21966/1.437736</td>
+    </tr>
+    <tr>
       <td>2026-09-28</td>
       <td>Putting fjord biodiversity on the map for British Columbia conservation planning</td>
       <td>Broken link (202): https://fjedna.shinyapps.io/census-app1/</td>
@@ -2480,6 +2453,21 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>2026-09-10</td>
       <td>Data from Manuscript: Parasites of the hermit crab Pagurus hirsutiusculus; distribution, prevalence, and thermal ecology</td>
       <td>GitHub release date mismatch: latest release 2026-09-03 is not in the same year as the data reference date (publication 2025-11-19) https://github.com/HakaiInstitute/hermitcrabparasites_abbott/releases/latest</td>
+    </tr>
+    <tr>
+      <td>2026-09-08</td>
+      <td>North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory</td>
+      <td>Broken link (404): https://doi.org/10.21966/ntdg-e790</td>
+    </tr>
+    <tr>
+      <td>2026-09-08</td>
+      <td>North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory</td>
+      <td>Metadata mismatch: author 'Hakai Geospatial' in CKAN record not found in DataCite</td>
+    </tr>
+    <tr>
+      <td>2026-09-08</td>
+      <td>North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory</td>
+      <td>Metadata mismatch: creator 'Hakai Institute' in DataCite not found in CKAN record</td>
     </tr>
     <tr>
       <td>2026-08-25</td>
@@ -2532,6 +2520,16 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>Resource is also listed as a Related Work: https://drive.google.com/file/d/1darjhrdMVVZESNy0D_8aRbos95RkUfjR/view?usp=drive_link</td>
     </tr>
     <tr>
+      <td>2026-06-23</td>
+      <td>Spatial extent of surface canopy kelp (Nereocystis luetkeana) derived from fixed-wing surveys (2023), Denman Island to south Quadra Island, British Columbia, Canada</td>
+      <td>Metadata mismatch: related identifier 'https://drive.google.com/file/d/1MU9-7bIEaKUnevgz_mRYdTDm7j653khG/view?usp=drive_link' (IsDescribedBy) in DataCite not found in CKAN</td>
+    </tr>
+    <tr>
+      <td>2026-06-23</td>
+      <td>Spatial extent of surface canopy kelp (Nereocystis luetkeana) derived from fixed-wing surveys (2023), Denman Island to south Quadra Island, British Columbia, Canada</td>
+      <td>Metadata mismatch: related work '10.48321/d18s8d' in CKAN not found in DataCite</td>
+    </tr>
+    <tr>
       <td>2026-06-22</td>
       <td>Biogeochemical Sampling of 28 Streams on Vancouver Island</td>
       <td>Invalid Resource URL: https://github.com/HakaiInstitute/Biogeochemical-Sampling-of-28-Streams-on-Vancouver-Island returned status_code=404</td>
@@ -2555,11 +2553,6 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>2026-06-03</td>
       <td>Observed stream flow from seven small coastal watersheds in British Columbia, Canada, Sept 2013 - Sept 2019</td>
       <td>GitHub release date mismatch: latest release 2022-09-02 is not in the same year as the data reference date (publication 2019-12-25) https://github.com/HakaiInstitute/RatingCurve</td>
-    </tr>
-    <tr>
-      <td>2026-05-25</td>
-      <td>Nearshore substrates of the McMullin Group Islands - British Columbia - 2017</td>
-      <td>Invalid Resource URL: https://drive.google.com/open?id=12Spn0fnOC91dLOahgcf94_lrELHvXFX6 returned status_code=404</td>
     </tr>
     <tr>
       <td>2026-05-11</td>

@@ -76,29 +76,24 @@ This page present the list of all the records associated with the issue: **Metad
       <td>Metadata mismatch: creator 'Hakai Institute' in DataCite not found in CKAN record</td>
     </tr>
     <tr>
-      <td>2026-12-07</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2023), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/kqzp-f639' (Continues) in DataCite not found in CKAN</td>
+      <td>2026-09-08</td>
+      <td>North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory</td>
+      <td>Metadata mismatch: author 'Hakai Geospatial' in CKAN record not found in DataCite</td>
     </tr>
     <tr>
-      <td>2026-12-07</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2023), Central Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/w08z-zk15' (IsContinuedBy) in DataCite not found in CKAN</td>
+      <td>2026-09-08</td>
+      <td>North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory</td>
+      <td>Metadata mismatch: creator 'Hakai Institute' in DataCite not found in CKAN record</td>
     </tr>
     <tr>
-      <td>2026-12-03</td>
-      <td>Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), North Coast, British Columbia, Canada</td>
-      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/nwg7-fe05' (IsContinuedBy) in DataCite not found in CKAN</td>
+      <td>2026-06-23</td>
+      <td>Spatial extent of surface canopy kelp (Nereocystis luetkeana) derived from fixed-wing surveys (2023), Denman Island to south Quadra Island, British Columbia, Canada</td>
+      <td>Metadata mismatch: related identifier 'https://drive.google.com/file/d/1MU9-7bIEaKUnevgz_mRYdTDm7j653khG/view?usp=drive_link' (IsDescribedBy) in DataCite not found in CKAN</td>
     </tr>
     <tr>
-      <td>2026-12-02</td>
-      <td>Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout Coastal BC (Research)</td>
-      <td>Metadata mismatch: related work '10.21966/j3j5-wt70' in CKAN not found in DataCite</td>
-    </tr>
-    <tr>
-      <td>2026-12-02</td>
-      <td>Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout Coastal BC (Research)</td>
-      <td>Metadata mismatch: related work '10.21966/n0h9-cq15' in CKAN not found in DataCite</td>
+      <td>2026-06-23</td>
+      <td>Spatial extent of surface canopy kelp (Nereocystis luetkeana) derived from fixed-wing surveys (2023), Denman Island to south Quadra Island, British Columbia, Canada</td>
+      <td>Metadata mismatch: related work '10.48321/d18s8d' in CKAN not found in DataCite</td>
     </tr>
   </tbody>
 </table>
