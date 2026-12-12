@@ -16,14 +16,14 @@ This page present the list of all the records associated with the issue: **Resou
   </thead>
   <tbody>
     <tr>
-      <td>2026-08-19</td>
-      <td>Rocky Subtidal Fish and Invertebrate Community Surveys from the Central Coast of BC</td>
-      <td>Resource GitHub repository is not under the HakaiInstitute organization: http://github.com/HakaiInstitute/rocky-subtidal-fish-invertebrate/releases/latest</td>
-    </tr>
-    <tr>
-      <td>2026-06-08</td>
+      <td>2026-12-10</td>
       <td>Sea surface temperature data in False Creek, British Columbia</td>
       <td>Resource GitHub repository is not under the HakaiInstitute organization: http://github.com/HakaiInstitute/bioblitz-2022-false-creek-sensor-data/releases/latest</td>
+    </tr>
+    <tr>
+      <td>2026-12-10</td>
+      <td>Rocky Subtidal Fish and Invertebrate Community Surveys from the Central Coast of BC</td>
+      <td>Resource GitHub repository is not under the HakaiInstitute organization: http://github.com/HakaiInstitute/rocky-subtidal-fish-invertebrate/releases/latest</td>
     </tr>
   </tbody>
 </table>

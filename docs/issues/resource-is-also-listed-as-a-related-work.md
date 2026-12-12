@@ -16,7 +16,7 @@ This page present the list of all the records associated with the issue: **Resou
   </thead>
   <tbody>
     <tr>
-      <td>2026-06-26</td>
+      <td>2026-12-10</td>
       <td>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</td>
       <td>Resource is also listed as a Related Work: https://drive.google.com/file/d/1darjhrdMVVZESNy0D_8aRbos95RkUfjR/view?usp=drive_link</td>
     </tr>

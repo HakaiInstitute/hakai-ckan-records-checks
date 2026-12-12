@@ -16,6 +16,26 @@ This page present the list of all the records associated with the issue: **GitHu
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-10</td>
+      <td>Seastar & Macroinvertebrate Dynamics - BC Central Coast</td>
+      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_seastarSwaths/releases</td>
+    </tr>
+    <tr>
+      <td>2026-12-10</td>
+      <td>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast</td>
+      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_surfgrassInverts/releases</td>
+    </tr>
+    <tr>
+      <td>2026-12-10</td>
+      <td>Surfgrass Community Structure - Length & Density - BC Central Coast</td>
+      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_surfgrassLength/releases</td>
+    </tr>
+    <tr>
+      <td>2026-12-10</td>
+      <td>Data from Manuscript: Parasites of the hermit crab Pagurus hirsutiusculus; distribution, prevalence, and thermal ecology</td>
+      <td>GitHub release date mismatch: latest release 2026-09-03 is not in the same year as the data reference date (publication 2025-11-19) https://github.com/HakaiInstitute/hermitcrabparasites_abbott/releases/latest</td>
+    </tr>
+    <tr>
       <td>2026-11-26</td>
       <td>Data for Paper: Effect of environmental DNA sampling resolution in detecting nearshore fish biodiversity compared to capture surveys</td>
       <td>GitHub release date mismatch: latest release 2023-11-21 is not in the same year as the data reference date (publication 2024-10-14) https://github.com/hakaiinstitute/calvert_12S_methods_2018-2020</td>
@@ -24,26 +44,6 @@ This page present the list of all the records associated with the issue: **GitHu
       <td>2026-10-16</td>
       <td>Data for Paper: Detection differences between eDNA and mid-water trawls are driven by fish biomass and habitat preferences</td>
       <td>GitHub release date mismatch: latest release 2023-10-05 is not in the same year as the data reference date (publication 2024-07-14) https://github.com/hakaiInstitute/trawl_eDNA_methods</td>
-    </tr>
-    <tr>
-      <td>2026-09-10</td>
-      <td>Data from Manuscript: Parasites of the hermit crab Pagurus hirsutiusculus; distribution, prevalence, and thermal ecology</td>
-      <td>GitHub release date mismatch: latest release 2026-09-03 is not in the same year as the data reference date (publication 2025-11-19) https://github.com/HakaiInstitute/hermitcrabparasites_abbott/releases/latest</td>
-    </tr>
-    <tr>
-      <td>2026-07-20</td>
-      <td>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast</td>
-      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_surfgrassInverts/releases</td>
-    </tr>
-    <tr>
-      <td>2026-07-17</td>
-      <td>Seastar & Macroinvertebrate Dynamics - BC Central Coast</td>
-      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_seastarSwaths/releases</td>
-    </tr>
-    <tr>
-      <td>2026-07-17</td>
-      <td>Surfgrass Community Structure - Length & Density - BC Central Coast</td>
-      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_surfgrassLength/releases</td>
     </tr>
     <tr>
       <td>2026-07-13</td>

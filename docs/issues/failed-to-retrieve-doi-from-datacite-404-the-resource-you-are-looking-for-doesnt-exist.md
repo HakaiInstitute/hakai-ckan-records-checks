@@ -16,7 +16,7 @@ This page present the list of all the records associated with the issue: **Faile
   </thead>
   <tbody>
     <tr>
-      <td>2026-12-04</td>
+      <td>2026-12-10</td>
       <td>Data record does not exist anymore: Bathymetric Substrate Survey of the Hoeya Sill - 2023</td>
       <td>Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.: 10.21966/h9x2-t918</td>
     </tr>
