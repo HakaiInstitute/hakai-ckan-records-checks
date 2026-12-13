@@ -16,9 +16,9 @@ This page present the list of all the records associated with the issue: **Broke
   </thead>
   <tbody>
     <tr>
-      <td>2026-12-04</td>
-      <td>Data record does not exist anymore: Bathymetric Substrate Survey of the Hoeya Sill - 2023</td>
-      <td>Broken link (connection error): https://doi.org/10.21966/h9x2-t918</td>
+      <td>2026-12-10</td>
+      <td>Discovery Islands LiDAR Dataset&nbsp;&nbsp;- 2014 - British Columbia - Canada</td>
+      <td>Broken link (connection error): http://webapp.geod.nrcan.gc.ca/geod/data-donnees/station/report-rapport.php?id=M067000</td>
     </tr>
   </tbody>
 </table>
