@@ -4,10 +4,7 @@ import json
 import os
 import re
 from datetime import date, datetime, timezone
-<<<<<<< HEAD
 from pathlib import Path
-=======
->>>>>>> 2ac099d05f45983c820124660b9d3e9d09da303a
 
 import pandas as pd
 import requests
@@ -319,7 +316,6 @@ def test_record_requirements(record) -> pd.DataFrame:
             not is_related_work_url,
             f"Resource is also listed as a Related Work: {resource['url']}",
         )
-<<<<<<< HEAD
         if not link_blacklisted:
             try:
                 status_code = int(requests.get(resource["url"]).status_code)
@@ -332,19 +328,6 @@ def test_record_requirements(record) -> pd.DataFrame:
                 status_code in accepted,
                 f"Invalid Resource URL: {resource['url']} returned status_code={status_code}",
             )
-=======
-        try:
-            status_code = int(requests.get(resource["url"]).status_code)
-        except requests.exceptions.Timeout:
-            status_code = "timeout"
-        accepted = {200, 201, 401, 403, 418, 503}
-        if (not published_over_6_months) and GITHUB_REPO_ROOT_URL_RE.match(resource["url"]):
-            accepted.add(404)
-        _test(
-            status_code in accepted,
-            f"Invalid Resource URL: {resource['url']} returned status_code={status_code}",
-        )
->>>>>>> 2ac099d05f45983c820124660b9d3e9d09da303a
         if is_github_repo_url:
             is_hakai_org_repo = resource["url"].lower().startswith("https://github.com/hakaiinstitute/")
             _test(
