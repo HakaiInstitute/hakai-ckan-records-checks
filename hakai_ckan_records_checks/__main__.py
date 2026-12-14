@@ -145,6 +145,7 @@ def review_records(ckan: str, max_workers, records_ids: list = None) -> dict:
         records = {"result": records_ids}
 
     logger.info(f"Found {len(records['result'])} records in CKAN instance")
+    ignored_records = hakai.load_ignored_records()
     results = []
     with tqdm(
         total=len(records["result"]), desc="Checking records", unit="records"
@@ -153,7 +154,7 @@ def review_records(ckan: str, max_workers, records_ids: list = None) -> dict:
             futures = [
                 executor.submit(_review_record, record_id)
                 for record_id in records["result"]
-                if record_id not in IGNORE_RECORD_IDS
+                if record_id not in IGNORE_RECORD_IDS and record_id not in ignored_records
             ]
             for future in as_completed(futures):
                 results.append(future.result())

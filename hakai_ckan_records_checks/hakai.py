@@ -33,14 +33,25 @@ _SKIP_URL_PREFIXES = (
 
 
 LINK_BLACKLIST_FILE = Path(__file__).parent.parent / "link_check_blacklist.txt"
+IGNORED_RECORDS_FILE = Path(__file__).parent.parent / "ignored_records.txt"
+
+
+def _load_entries(path: Path) -> set:
+    """Read one entry per line, ignoring blank lines and '#' comments."""
+    if not path.exists():
+        return set()
+    entries = (line.split("#", 1)[0].strip() for line in path.read_text(encoding="utf-8").splitlines())
+    return {entry for entry in entries if entry}
 
 
 def load_link_blacklist(path: Path = LINK_BLACKLIST_FILE) -> set:
     """Return record ids/names whose link status checks should be skipped."""
-    if not path.exists():
-        return set()
-    entries = (line.split("#", 1)[0].strip() for line in path.read_text().splitlines())
-    return {entry for entry in entries if entry}
+    return _load_entries(path)
+
+
+def load_ignored_records(path: Path = IGNORED_RECORDS_FILE) -> set:
+    """Return record ids/names that are not checked at all."""
+    return _load_entries(path)
 
 
 def _is_link_blacklisted(record, blacklist) -> bool:

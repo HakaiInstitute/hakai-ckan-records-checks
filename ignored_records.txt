@@ -1,0 +1,11 @@
+# Records that are not checked at all (no metadata, DOI, link or contact checks, and
+# they do not appear in the dashboard or issue counts).
+# One entry per line: the CKAN dataset name or the record id. Anything after '#' is a comment.
+# The checker lists records by dataset name, so list the name; add the id as well so
+# runs that pass record ids explicitly also skip it.
+#
+# To skip only the link/URL status checks for a record, use link_check_blacklist.txt instead.
+
+# Tombstone record: Data record does not exist anymore: Bathymetric Substrate Survey of the Hoeya Sill - 2023
+ca-cioos_c34dba66-59dd-4687-b21a-47f7fd230c72
+218d7bf5-8f01-4ee2-b0d2-e2dbd81594a9
