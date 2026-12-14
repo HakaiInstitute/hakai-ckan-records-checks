@@ -8,6 +8,8 @@ DOIs = ["10.21966/1.715784"]
 @pytest.mark.parametrize("doi", DOIs)
 def test_get_doi(doi):
     datacite = Datacite()
-    response = datacite.get_doi(doi)
+    # get_doi returns a (metadata, error_message) tuple
+    response, error = datacite.get_doi(doi)
     assert doi
+    assert error is None
     assert response["data"]["id"] == doi

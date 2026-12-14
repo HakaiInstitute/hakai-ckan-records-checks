@@ -1,0 +1,12 @@
+# Records excluded from link/URL status checks.
+# One CKAN record id (or name) per line. Anything after '#' is a comment.
+# Blacklisted records still get all other checks (metadata, DOI, contacts, etc.);
+# only the broken-link / resource-URL status checks are skipped.
+#
+# Example:
+# 0026051c-f514-45d2-bb17-bfe1dc53e96c  # resource host is down, tracked in issue #123
+
+caf810f0-228a-4827-856c-f9b07a2377af  # Daily satellite (Sentinel 3A and 3B) chlorophyll and suspended matter - doi.org 202 broken links
+185462b6-5d10-43d8-91b2-b92010e80ff4  # Sentinel 3A and 3B ... 8-Day Average (Research) - doi.org 202 broken links
+acd6c43f-6cbd-43c8-9bff-7d9ae6630295  # Vertical Water Properties Profiles (CTD) from the Hakai Institute Juvenile Salmon Program (Provisional)
+c7a168e8-f15e-446f-a49d-0b4a1f043ac2  # Putting fjord biodiversity on the map for British Columbia conservation planning - shinyapps 202

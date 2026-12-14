@@ -4,6 +4,7 @@ import json
 import os
 import re
 from datetime import date, datetime, timezone
+from pathlib import Path
 
 import pandas as pd
 import requests
@@ -38,6 +39,35 @@ _SKIP_URL_PREFIXES = (
     "https://www.opengis.net",
     "https://schemas.isotc211.org",
 )
+
+
+from pathlib import Path
+
+
+LINK_BLACKLIST_FILE = Path(__file__).parent.parent / "link_check_blacklist.txt"
+IGNORED_RECORDS_FILE = Path(__file__).parent.parent / "ignored_records.txt"
+
+
+def _load_entries(path: Path) -> set:
+    """Read one entry per line, ignoring blank lines and '#' comments."""
+    if not path.exists():
+        return set()
+    entries = (line.split("#", 1)[0].strip() for line in path.read_text(encoding="utf-8").splitlines())
+    return {entry for entry in entries if entry}
+
+
+def load_link_blacklist(path: Path = LINK_BLACKLIST_FILE) -> set:
+    """Return record ids/names whose link status checks should be skipped."""
+    return _load_entries(path)
+
+
+def load_ignored_records(path: Path = IGNORED_RECORDS_FILE) -> set:
+    """Return record ids/names that are not checked at all."""
+    return _load_entries(path)
+
+
+def _is_link_blacklisted(record, blacklist) -> bool:
+    return record.get("id") in blacklist or record.get("name") in blacklist
 
 
 def _normalize_name(name):
@@ -271,6 +301,7 @@ def test_record_requirements(record) -> pd.DataFrame:
             pass
 
     # Resources
+    link_blacklisted = _is_link_blacklisted(record, load_link_blacklist())
     for index, resource in enumerate(record.get("resources", [])):
         _test(resource["name"] != "", "Empty resource name")
         _test(resource["url"] != "", "Empty resource url")
@@ -285,17 +316,18 @@ def test_record_requirements(record) -> pd.DataFrame:
             not is_related_work_url,
             f"Resource is also listed as a Related Work: {resource['url']}",
         )
-        try:
-            status_code = int(requests.get(resource["url"]).status_code)
-        except requests.exceptions.Timeout:
-            status_code = "timeout"
-        accepted = {200, 201, 401, 403, 418, 503}
-        if (not published_over_6_months) and GITHUB_REPO_ROOT_URL_RE.match(resource["url"]):
-            accepted.add(404)
-        _test(
-            status_code in accepted,
-            f"Invalid Resource URL: {resource['url']} returned status_code={status_code}",
-        )
+        if not link_blacklisted:
+            try:
+                status_code = int(requests.get(resource["url"]).status_code)
+            except requests.exceptions.Timeout:
+                status_code = "timeout"
+            accepted = {200, 201, 401, 403, 418, 503}
+            if (not published_over_6_months) and GITHUB_REPO_ROOT_URL_RE.match(resource["url"]):
+                accepted.add(404)
+            _test(
+                status_code in accepted,
+                f"Invalid Resource URL: {resource['url']} returned status_code={status_code}",
+            )
         if is_github_repo_url:
             is_hakai_org_repo = resource["url"].lower().startswith("https://github.com/hakaiinstitute/")
             _test(
@@ -396,6 +428,8 @@ def check_record_links(record) -> list:
     the lychee link checker).
     """
     results = []
+    if _is_link_blacklisted(record, load_link_blacklist()):
+        return results
     # 401/403 mean auth-required (resource exists), 418/503 are transient/intentional
     ok_statuses = {200, 201, 301, 302, 307, 308, 401, 403, 418, 503}
     for url in _extract_record_links(record):
