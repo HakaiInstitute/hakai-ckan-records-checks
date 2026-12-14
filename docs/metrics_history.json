@@ -1,5 +1,6 @@
 [
   {
+<<<<<<< HEAD
     "date": "2026-10-12",
     "total_records": 307,
     "records_with_issues": 16,
@@ -96,6 +97,8 @@
     "pct_with_doi": 96.4
   },
   {
+=======
+>>>>>>> 2ac099d05f45983c820124660b9d3e9d09da303a
     "date": "2026-10-28",
     "total_records": 307,
     "records_with_issues": 18,
@@ -310,5 +313,104 @@
     "total_records": 315,
     "records_with_issues": 19,
     "pct_with_doi": 96.2
+<<<<<<< HEAD
+=======
+  },
+  {
+    "date": "2026-12-03",
+    "total_records": 316,
+    "records_with_issues": 20,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-03",
+    "total_records": 315,
+    "records_with_issues": 20,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-03",
+    "total_records": 318,
+    "records_with_issues": 19,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-04",
+    "total_records": 317,
+    "records_with_issues": 13,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-05",
+    "total_records": 319,
+    "records_with_issues": 15,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-06",
+    "total_records": 320,
+    "records_with_issues": 15,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-07",
+    "total_records": 320,
+    "records_with_issues": 15,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-08",
+    "total_records": 320,
+    "records_with_issues": 21,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-08",
+    "total_records": 321,
+    "records_with_issues": 43,
+    "pct_with_doi": 96.3
+  },
+  {
+    "date": "2026-12-08",
+    "total_records": 321,
+    "records_with_issues": 49,
+    "pct_with_doi": 96.3
+  },
+  {
+    "date": "2026-12-09",
+    "total_records": 321,
+    "records_with_issues": 44,
+    "pct_with_doi": 96.3
+  },
+  {
+    "date": "2026-12-10",
+    "total_records": 320,
+    "records_with_issues": 44,
+    "pct_with_doi": 96.2
+  },
+  {
+    "date": "2026-12-11",
+    "total_records": 321,
+    "records_with_issues": 113,
+    "pct_with_doi": 96.3
+  },
+  {
+    "date": "2026-12-12",
+    "total_records": 321,
+    "records_with_issues": 112,
+    "pct_with_doi": 96.3
+  },
+  {
+    "date": "2026-12-13",
+    "total_records": 321,
+    "records_with_issues": 113,
+    "pct_with_doi": 96.3
+  },
+  {
+    "date": "2026-12-14",
+    "total_records": 321,
+    "records_with_issues": 113,
+    "pct_with_doi": 96.3
+>>>>>>> 2ac099d05f45983c820124660b9d3e9d09da303a
   }
 ]
