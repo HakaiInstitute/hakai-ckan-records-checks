@@ -146,15 +146,29 @@ def review_records(ckan: str, max_workers, records_ids: list = None) -> dict:
 
     logger.info(f"Found {len(records['result'])} records in CKAN instance")
     ignored_records = hakai.load_ignored_records()
+    records_to_check = [
+        record_id
+        for record_id in records["result"]
+        if record_id not in IGNORE_RECORD_IDS and record_id not in ignored_records
+    ]
+    if not records_to_check:
+        # Nothing to aggregate (e.g. --record_ids only names ignored records). Return None so the
+        # caller exits cleanly instead of caching or writing empty results over the existing output.
+        logger.warning(
+            f"No records left to check: all {len(records['result'])} requested record(s) are ignored. "
+            "See ignored_records.txt."
+        )
+        return None
+    logger.info(f"Skipping {len(records['result']) - len(records_to_check)} ignored record(s)")
+
     results = []
     with tqdm(
-        total=len(records["result"]), desc="Checking records", unit="records"
+        total=len(records_to_check), desc="Checking records", unit="records"
     ) as pbar:
         with ThreadPoolExecutor(max_workers=max_workers) as executor:
             futures = [
                 executor.submit(_review_record, record_id)
-                for record_id in records["result"]
-                if record_id not in IGNORE_RECORD_IDS and record_id not in ignored_records
+                for record_id in records_to_check
             ]
             for future in as_completed(futures):
                 results.append(future.result())
@@ -277,6 +291,9 @@ def main(ckan_url, record_ids, api_key, output, max_workers, log_level, cache):
             results = pickle.load(file)
     else:
         results = review_records(ckan, max_workers, record_ids)
+        if results is None:
+            logger.info("Nothing to report, exiting without updating the cache or output")
+            return
 
         with open(CACHE_FILE, "wb") as file:
             logger.info("Caching results")
