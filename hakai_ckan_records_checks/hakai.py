@@ -40,6 +40,9 @@ _SKIP_URL_PREFIXES = (
 )
 
 
+from pathlib import Path
+
+
 LINK_BLACKLIST_FILE = Path(__file__).parent.parent / "link_check_blacklist.txt"
 IGNORED_RECORDS_FILE = Path(__file__).parent.parent / "ignored_records.txt"
 
