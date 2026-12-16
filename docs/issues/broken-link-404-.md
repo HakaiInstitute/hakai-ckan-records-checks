@@ -16,6 +16,11 @@ This page present the list of all the records associated with the issue: **Broke
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-10</td>
+      <td>Time series of eelgrass (Zostera marina) meadow extent derived from drone surveys, Central Coast, British Columbia</td>
+      <td>Broken link (404): https://doi.org/10.21966/9cbv-ra30</td>
+    </tr>
+    <tr>
       <td>2026-10-29</td>
       <td>Parasitism of an intertidal foundation species: Allometric scaling and environmental constraints on trematode distribution in barnacles across biological scales</td>
       <td>Broken link (404): https://doi.org/10.21966/ekwk-r335</td>
