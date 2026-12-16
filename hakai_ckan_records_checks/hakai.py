@@ -18,6 +18,11 @@ GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
 GITHUB_REPO_URL_RE = re.compile(r"^https?://github\.com/([^/]+)/([^/]+?)(?:/.*)?$")
 # Repository-root URLs only (no /releases/..., /blob/..., etc.); used for the 404 grace period
 GITHUB_REPO_ROOT_URL_RE = re.compile(r"^https?://github\.com/[^/]+/[^/]+/?$")
+# URLs pinned to a specific version (tag, file, commit, archive); a newer release doesn't make these stale
+GITHUB_PINNED_URL_RE = re.compile(
+    r"^https?://github\.com/[^/]+/[^/]+/(?:releases/(?:tag|download)/|tree/|blob/|archive/|commit/)",
+    re.IGNORECASE,
+)
 ERDDAP_RESOURCE_URL_RE = re.compile(r"^(https?://[^/]+/erddap)/(?:tabledap|griddap|info)/([^./]+)")
 _github_session = requests.Session()
 _erddap_session = requests.Session()
@@ -334,7 +339,8 @@ def test_record_requirements(record) -> pd.DataFrame:
                 is_hakai_org_repo,
                 f"Resource GitHub repository is not under the HakaiInstitute organization: {resource['url']}",
             )
-            if is_hakai_org_repo and reference_date and not is_related_work_url:
+            is_pinned_version = bool(GITHUB_PINNED_URL_RE.match(resource["url"]))
+            if is_hakai_org_repo and reference_date and not is_related_work_url and not is_pinned_version:
                 release_date = _get_latest_github_release_date(*owner_repo)
                 if release_date is not None:
                     _test(

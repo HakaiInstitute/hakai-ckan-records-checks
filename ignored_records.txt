@@ -9,3 +9,7 @@
 # Tombstone record: Data record does not exist anymore: Bathymetric Substrate Survey of the Hoeya Sill - 2023
 ca-cioos_c34dba66-59dd-4687-b21a-47f7fd230c72
 218d7bf5-8f01-4ee2-b0d2-e2dbd81594a9
+
+# Tombstone record: Data record does not exist anymore: North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory
+ca-cioos_940218ef-d7f8-4f3f-9e69-52150ecdbec5
+bc1133da-5601-4f92-bc53-41be547c936b
