@@ -60,6 +60,11 @@
     "aliases": []
   },
   {
+    "version": "fix-minor-bugs",
+    "title": "fix-minor-bugs",
+    "aliases": []
+  },
+  {
     "version": "fix-metadata-mismatch",
     "title": "fix-metadata-mismatch",
     "aliases": []
