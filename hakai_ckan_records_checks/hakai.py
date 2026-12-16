@@ -18,6 +18,11 @@ GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
 GITHUB_REPO_URL_RE = re.compile(r"^https?://github\.com/([^/]+)/([^/]+?)(?:/.*)?$")
 # Repository-root URLs only (no /releases/..., /blob/..., etc.); used for the 404 grace period
 GITHUB_REPO_ROOT_URL_RE = re.compile(r"^https?://github\.com/[^/]+/[^/]+/?$")
+# URLs pinned to a specific version (tag, file, commit, archive); a newer release doesn't make these stale
+GITHUB_PINNED_URL_RE = re.compile(
+    r"^https?://github\.com/[^/]+/[^/]+/(?:releases/(?:tag|download)/|tree/|blob/|archive/|commit/)",
+    re.IGNORECASE,
+)
 ERDDAP_RESOURCE_URL_RE = re.compile(r"^(https?://[^/]+/erddap)/(?:tabledap|griddap|info)/([^./]+)")
 _github_session = requests.Session()
 _erddap_session = requests.Session()
@@ -334,7 +339,8 @@ def test_record_requirements(record) -> pd.DataFrame:
                 is_hakai_org_repo,
                 f"Resource GitHub repository is not under the HakaiInstitute organization: {resource['url']}",
             )
-            if is_hakai_org_repo and reference_date and not is_related_work_url:
+            is_pinned_version = bool(GITHUB_PINNED_URL_RE.match(resource["url"]))
+            if is_hakai_org_repo and reference_date and not is_related_work_url and not is_pinned_version:
                 release_date = _get_latest_github_release_date(*owner_repo)
                 if release_date is not None:
                     _test(
@@ -449,6 +455,62 @@ def check_record_links(record) -> list:
         except requests.exceptions.RequestException:
             results.append([f"Broken link (connection error): {url}"])
     return results
+
+
+HAKAI_DOI_PREFIX = "10.21966/"
+# CKAN "association-type" values whose direction is unambiguous, mapped to
+# (inverse association-type, label for this side, label for the inverse side).
+# Other types (series, dependency, crossReference, revisionOf) map to DataCite relation
+# types of either direction (e.g. Continues / IsContinuedBy), which CKAN doesn't record.
+INVERSE_ASSOCIATION_TYPES = {
+    "largerWorkCitation": ("isComposedOf", "Is Part Of", "Has Part"),
+    "isComposedOf": ("largerWorkCitation", "Has Part", "Is Part Of"),
+}
+
+
+def _normalize_doi(code):
+    return re.sub(r"^https?://(dx\.)?doi\.org/", "", (code or "").strip(), flags=re.IGNORECASE).rstrip("/").lower()
+
+
+def find_missing_inverse_related_works(records):
+    """Find related works that point to another catalogue record without the inverse link back.
+
+    ``records`` is a list of dicts with ``record_id``, ``title``, ``doi`` and ``related_works``
+    (the CKAN ``aggregation-info`` list). If record A lists record B (a Hakai DOI) as
+    "Is Part Of", B should list A as "Has Part", and vice versa. Returns a list of
+    ``{"record_id", "message"}`` issues, attached to the record missing the link.
+    Targets that aren't among ``records`` (not in the catalogue, ignored) are skipped.
+    """
+    by_doi = {_normalize_doi(r["doi"]): r for r in records if r.get("doi")}
+    issues = []
+    for rec in records:
+        own_doi = _normalize_doi(rec.get("doi"))
+        if not own_doi:
+            continue
+        for rel in rec.get("related_works") or []:
+            rel_type = rel.get("association-type")
+            target_doi = _normalize_doi(rel.get("aggregate-dataset-identifier_code"))
+            if rel_type not in INVERSE_ASSOCIATION_TYPES or not target_doi.startswith(HAKAI_DOI_PREFIX):
+                continue
+            target = by_doi.get(target_doi)
+            if target is None or target is rec:
+                continue
+            inverse_type, label, inverse_label = INVERSE_ASSOCIATION_TYPES[rel_type]
+            has_inverse = any(
+                back.get("association-type") == inverse_type
+                and _normalize_doi(back.get("aggregate-dataset-identifier_code")) == own_doi
+                for back in target.get("related_works") or []
+            )
+            if not has_inverse:
+                issues.append(
+                    {
+                        "record_id": target["record_id"],
+                        # Everything before the first ':' is the category shown in the summary chart
+                        "message": f"Missing inverse related work: '{rec.get('title')}' (https://doi.org/{own_doi}) "
+                        f"lists this record as '{label}', so this record should list it as '{inverse_label}'",
+                    }
+                )
+    return issues
 
 
 @logger.catch(default={})
