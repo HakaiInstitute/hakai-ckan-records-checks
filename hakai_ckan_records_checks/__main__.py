@@ -137,6 +137,7 @@ def review_records(ckan: str, max_workers, records_ids: list = None) -> dict:
             "test_results": test_results,
             "summary": summary,
             "contacts": contacts,
+            "related_works": record["result"].get("aggregation-info", []),
         }
 
     if not records_ids:
@@ -244,6 +245,22 @@ def review_records(ckan: str, max_workers, records_ids: list = None) -> dict:
                     if _fuzzy_match(org, known_org):
                         extra_issues.append({"record_id": record_id, "message": f"Organization missing ROR: {org}"})
                         break
+
+    # Related works between catalogue records must be reciprocal (Is Part Of <-> Has Part)
+    extra_issues.extend(
+        hakai.find_missing_inverse_related_works(
+            [
+                {
+                    "record_id": result["record_id"],
+                    "title": result["summary"].get("title"),
+                    "doi": result["summary"].get("doi"),
+                    "related_works": result.get("related_works", []),
+                }
+                for result in results
+                if result
+            ]
+        )
+    )
 
     if extra_issues:
         extra_df = pd.DataFrame(extra_issues).drop_duplicates()
