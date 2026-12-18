@@ -16,19 +16,19 @@ This page present the list of all the records associated with the issue: **Metad
   </thead>
   <tbody>
     <tr>
-      <td>2026-12-10</td>
-      <td>Hakai Place Names Service - Coastal British Columbia - Canada</td>
-      <td>Metadata mismatch: author 'GeoBC Branch' in CKAN record not found in DataCite</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
+      <td>2026-12-16</td>
       <td>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</td>
       <td>Metadata mismatch: author 'Hakai Geospatial' in CKAN record not found in DataCite</td>
     </tr>
     <tr>
-      <td>2026-12-10</td>
+      <td>2026-12-16</td>
       <td>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</td>
       <td>Metadata mismatch: creator 'Hakai Institute' in DataCite not found in CKAN record</td>
+    </tr>
+    <tr>
+      <td>2026-12-10</td>
+      <td>Hakai Place Names Service - Coastal British Columbia - Canada</td>
+      <td>Metadata mismatch: author 'GeoBC Branch' in CKAN record not found in DataCite</td>
     </tr>
     <tr>
       <td>2026-12-10</td>
@@ -37,23 +37,18 @@ This page present the list of all the records associated with the issue: **Metad
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Seastar & Macroinvertebrate Dynamics - BC Central Coast</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2025'</td>
+      <td>Kelp Canopy Extent - 2014 - NW Calvert Island</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/63rs-yt91' (Continues) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Surfgrass Community Structure - Length & Density - BC Central Coast</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2025'</td>
+      <td>Kelp Canopy Extent 2006 - NW Calvert Island</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/63rs-yt91' (IsContinuedBy) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2025'</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Data from Manuscript: Parasites of the hermit crab Pagurus hirsutiusculus; distribution, prevalence, and thermal ecology</td>
-      <td>Metadata mismatch: publication year CKAN='2025' | DataCite='2026'</td>
+      <td>Kelp Canopy Extent - 2015 - NW Calvert Island - British Columbia - Canada</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/agnf-hj89' (Continues) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-10</td>
@@ -62,28 +57,8 @@ This page present the list of all the records associated with the issue: **Metad
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast</td>
-      <td>Metadata mismatch: version CKAN='2.1.0' | DataCite='2.2.0'</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Surfgrass Community Structure - Length & Density - BC Central Coast</td>
-      <td>Metadata mismatch: version CKAN='3.1.0' | DataCite='3.2.0'</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Seastar & Macroinvertebrate Dynamics - BC Central Coast</td>
-      <td>Metadata mismatch: version CKAN='3.1.0' | DataCite='3.2.1'</td>
-    </tr>
-    <tr>
-      <td>2026-11-26</td>
-      <td>Data for Paper: Effect of environmental DNA sampling resolution in detecting nearshore fish biodiversity compared to capture surveys</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2023'</td>
-    </tr>
-    <tr>
-      <td>2026-10-16</td>
-      <td>Data for Paper: Detection differences between eDNA and mid-water trawls are driven by fish biomass and habitat preferences</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2023'</td>
+      <td>Kelp Canopy Extent 2012 - NW Calvert Island</td>
+      <td>Metadata mismatch: related work '10.21966/q0wm-zk34' in CKAN not found in DataCite</td>
     </tr>
     <tr>
       <td>2026-06-23</td>
@@ -94,11 +69,6 @@ This page present the list of all the records associated with the issue: **Metad
       <td>2026-06-23</td>
       <td>Spatial extent of surface canopy kelp (Nereocystis luetkeana) derived from fixed-wing surveys (2023), Denman Island to south Quadra Island, British Columbia, Canada</td>
       <td>Metadata mismatch: related work '10.48321/d18s8d' in CKAN not found in DataCite</td>
-    </tr>
-    <tr>
-      <td>2024-06-27</td>
-      <td>Genetic Stock Identification of Juvenile Sockeye Salmon Captured in the Discovery Islands and Johnstone Strait BC, Canada</td>
-      <td>Metadata mismatch: publication year CKAN='2023' | DataCite='2024'</td>
     </tr>
   </tbody>
 </table>

@@ -12,7 +12,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
 <script>
 (function waitForPlotly() {
   if (typeof Plotly !== 'undefined') {
-    var fig = {"data": [{"hovertemplate": "Number of Records with Issue=%{text}<br>message=%{y}<extra></extra>", "legendgroup": "", "marker": {"color": "#AA2026", "pattern": {"shape": ""}}, "name": "", "orientation": "h", "showlegend": false, "text": [1.0, 1.0, 1.0, 1.0, 2.0, 4.0, 5.0, 5.0, 11.0, 13.0], "textposition": "outside", "x": [1, 1, 1, 1, 2, 4, 5, 5, 11, 13], "xaxis": "x", "y": ["Broken link (429)", "Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.", "No funder", "Resource is also listed as a Related Work", "Resource GitHub repository is not under the HakaiInstitute organization", "Broken link (404)", "ERDDAP data date mismatch", "Invalid Resource URL", "Metadata mismatch", "GitHub release date mismatch"], "yaxis": "y", "type": "bar", "cliponaxis": false}], "layout": {"template": {"data": {"scatter": [{"type": "scatter"}]}}, "xaxis": {"anchor": "y", "domain": [0.0, 1.0], "title": {"text": "Number of Records with Issue"}, "tickformat": "d"}, "yaxis": {"anchor": "x", "domain": [0.0, 1.0], "title": {}, "tickfont": {"size": 10}, "linecolor": "black", "automargin": true}, "legend": {"tracegroupgap": 0}, "margin": {"t": 20, "l": 0, "r": 60, "b": 40}, "barmode": "relative", "plot_bgcolor": "rgba(0,0,0,0)", "paper_bgcolor": "rgba(0,0,0,0)", "showlegend": false}};
+    var fig = {"data": [{"hovertemplate": "Number of Records with Issue=%{text}<br>message=%{y}<extra></extra>", "legendgroup": "", "marker": {"color": "#AA2026", "pattern": {"shape": ""}}, "name": "", "orientation": "h", "showlegend": false, "text": [1.0, 1.0, 2.0, 4.0, 5.0, 5.0, 6.0, 8.0], "textposition": "outside", "x": [1, 1, 2, 4, 5, 5, 6, 8], "xaxis": "x", "y": ["Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.", "No funder", "Broken link (429)", "Broken link (404)", "ERDDAP data date mismatch", "Invalid Resource URL", "GitHub release date mismatch", "Metadata mismatch"], "yaxis": "y", "type": "bar", "cliponaxis": false}], "layout": {"template": {"data": {"scatter": [{"type": "scatter"}]}}, "xaxis": {"anchor": "y", "domain": [0.0, 1.0], "title": {"text": "Number of Records with Issue"}, "tickformat": "d"}, "yaxis": {"anchor": "x", "domain": [0.0, 1.0], "title": {}, "tickfont": {"size": 10}, "linecolor": "black", "automargin": true}, "legend": {"tracegroupgap": 0}, "margin": {"t": 20, "l": 0, "r": 60, "b": 40}, "barmode": "relative", "plot_bgcolor": "rgba(0,0,0,0)", "paper_bgcolor": "rgba(0,0,0,0)", "showlegend": false}};
     var el = document.getElementById('issue-distribution-chart');
     Plotly.newPlot(el, fig.data, fig.layout, {responsive: true}).then(function() {
       el.on('plotly_click', function(data) {
@@ -107,8 +107,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>311</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_789a8909-d7de-45d7-987e-0de1f4186dfd'>Data for Paper: Effect of environmental DNA sampling resolution in detecting nearshore fish biodiversity compared to capture surveys</a></td>
       <td>2026-11-26</td>
-      <td>2026-11-26</td>
-      <td><a title='4ef0965c-2293-4478-bb28-8ad679f12c43' href='../records/4ef0965c-2293-4478-bb28-8ad679f12c43'>2</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>309</th>
@@ -157,7 +157,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_6795d6e1-cca7-484c-b5f3-0eff351b91df'>Observations from the 2024 Hakai Quadra Island Bioblitz</a></td>
       <td>2026-10-19</td>
       <td>2026-10-19</td>
-      <td></td>
+      <td><a title='c2718aaa-a372-4133-bcea-074d4f1ccbea' href='../records/c2718aaa-a372-4133-bcea-074d4f1ccbea'>1</a></td>
     </tr>
     <tr>
       <th>302</th>
@@ -191,8 +191,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>297</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_da232383-781d-4852-8542-cf0cb8aa5f26'>Data for Paper: Detection differences between eDNA and mid-water trawls are driven by fish biomass and habitat preferences</a></td>
       <td>2026-10-05</td>
-      <td>2026-10-16</td>
-      <td><a title='d269f354-8527-4e94-bb32-9de4fe3fabdf' href='../records/d269f354-8527-4e94-bb32-9de4fe3fabdf'>2</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>298</th>
@@ -367,7 +367,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_73abfecf-d35c-4f9c-a991-eee5cece08ea'>Kelp Canopy Extent 2012 - NW Calvert Island</a></td>
       <td>2026-08-31</td>
       <td>2026-12-10</td>
-      <td></td>
+      <td><a title='33bb67af-4d61-4b15-93a9-f3ab2498430b' href='../records/33bb67af-4d61-4b15-93a9-f3ab2498430b'>1</a></td>
     </tr>
     <tr>
       <th>272</th>
@@ -401,8 +401,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>269</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_d43a79c1-a6ba-4e37-8dc2-6ced6312828e'>Data from Manuscript: Parasites of the hermit crab Pagurus hirsutiusculus; distribution, prevalence, and thermal ecology</a></td>
       <td>2026-08-19</td>
-      <td>2026-12-10</td>
-      <td><a title='3988f8e8-36ea-4cda-9bd9-a03157116ef5' href='../records/3988f8e8-36ea-4cda-9bd9-a03157116ef5'>2</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>267</th>
@@ -471,8 +471,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>258</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_b45dbc9d-bf7a-4734-86cd-3397e7c9ac62'>Sea surface temperature data in False Creek, British Columbia</a></td>
       <td>2026-06-08</td>
-      <td>2026-12-10</td>
-      <td><a title='05dac0a6-a26c-4cb5-895d-132b5e2134cd' href='../records/05dac0a6-a26c-4cb5-895d-132b5e2134cd'>1</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>256</th>
@@ -842,8 +842,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>205</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_35beb32e-8dc9-42ab-9630-2ae23e414026'>Rocky Subtidal Fish and Invertebrate Community Surveys from the Central Coast of BC</a></td>
       <td>2025-01-28</td>
-      <td>2026-12-10</td>
-      <td><a title='4a949e26-fe94-4f63-a3c6-a62e19301102' href='../records/4a949e26-fe94-4f63-a3c6-a62e19301102'>1</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>204</th>
@@ -961,8 +961,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>192</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_43422dc8-2573-4f60-bf87-df447d57ab7a'>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</a></td>
       <td>2024-10-09</td>
-      <td>2026-12-10</td>
-      <td><a title='78efda1b-9688-4bcf-b16e-7167c17c0bcb' href='../records/78efda1b-9688-4bcf-b16e-7167c17c0bcb'>3</a></td>
+      <td>2026-12-16</td>
+      <td><a title='78efda1b-9688-4bcf-b16e-7167c17c0bcb' href='../records/78efda1b-9688-4bcf-b16e-7167c17c0bcb'>2</a></td>
     </tr>
     <tr>
       <th>187</th>
@@ -1052,8 +1052,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>175</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_6f6560e7-7497-4685-9df2-51c66080b7c9'>Genetic Stock Identification of Juvenile Sockeye Salmon Captured in the Discovery Islands and Johnstone Strait BC, Canada</a></td>
       <td>2024-01-18</td>
-      <td>2024-06-27</td>
-      <td><a title='582c6ff0-029e-44ba-8ba1-d3f2f39f2005' href='../records/582c6ff0-029e-44ba-8ba1-d3f2f39f2005'>2</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>174</th>
@@ -1241,15 +1241,15 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>145</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_93a9bb9a-b54e-4623-9e0e-93d8b7d0020b'>Surfgrass Community Structure - Length & Density - BC Central Coast</a></td>
       <td>2022-10-08</td>
-      <td>2026-12-10</td>
-      <td><a title='f51d96b5-1827-4aab-b1ce-575faff1fd03' href='../records/f51d96b5-1827-4aab-b1ce-575faff1fd03'>3</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>146</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_c89e35df-8a16-4efc-ae29-15f4e3da8a55'>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast</a></td>
       <td>2022-10-08</td>
-      <td>2026-12-10</td>
-      <td><a title='6ce6e697-d539-41b1-9771-b5e859a6ff50' href='../records/6ce6e697-d539-41b1-9771-b5e859a6ff50'>3</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>147</th>
@@ -1315,14 +1315,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>116</th>
+      <th>117</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_0e446321-34f3-4d5a-8c7d-79c89eb76373'>Stream temperature time-series – Calvert Island – 2013 - 2019</a></td>
       <td>2022-03-29</td>
       <td>2026-07-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>117</th>
+      <th>116</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_0e4f324c-6498-4c89-9e19-f2f9f474a1df'>LiDAR-derived Drainage Network for Calvert Island - British Columbia - Canada</a></td>
       <td>2022-03-29</td>
       <td>2026-07-17</td>
@@ -1336,7 +1336,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>120</th>
+      <th>119</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_23bc8c35-2e4e-4382-9296-a52d5ea49889'>Discharge Time Series (2013-2017) – Calvert Island</a></td>
       <td>2022-03-29</td>
       <td>2026-06-22</td>
@@ -1350,7 +1350,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>119</th>
+      <th>120</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_26443ab2-964f-4031-a53b-f132434573e8'>Ecosystem Comparison Plots - Calvert Island</a></td>
       <td>2022-03-29</td>
       <td>2026-12-10</td>
@@ -1385,14 +1385,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>127</th>
+      <th>126</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_74f47ab6-a1ca-4aef-9115-cf2baaf87bef'>Dissolved and particulate organic carbon chemistry for freshwater and marine stations from 2014 through 2016 on Calvert and Hecate Islands, British Columbia, Canada</a></td>
       <td>2022-03-29</td>
       <td>2026-07-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>126</th>
+      <th>127</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_765d00bb-beec-486c-bd00-e27f972b7324'>Microbial activity and carbon fluxes in rainforest soil – Tsunami Hill, Calvert Island – June 2015 - April 2016</a></td>
       <td>2022-03-29</td>
       <td>2026-06-04</td>
@@ -1543,7 +1543,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_0c8692f0-a103-4681-9247-9bb69c6e222e'>Kelp Canopy Extent - 2015 - NW Calvert Island - British Columbia - Canada</a></td>
       <td>2022-03-11</td>
       <td>2026-12-10</td>
-      <td></td>
+      <td><a title='ee09830d-dd5e-41eb-8aee-0fe9cef5fe79' href='../records/ee09830d-dd5e-41eb-8aee-0fe9cef5fe79'>1</a></td>
     </tr>
     <tr>
       <th>96</th>
@@ -1557,7 +1557,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_4034f474-4d52-4a9e-9650-f3c6bd5011e0'>Kelp Canopy Extent 2006 - NW Calvert Island</a></td>
       <td>2022-03-11</td>
       <td>2026-12-10</td>
-      <td></td>
+      <td><a title='0f19ac6e-dc86-445b-b2da-7b61a389222e' href='../records/0f19ac6e-dc86-445b-b2da-7b61a389222e'>1</a></td>
     </tr>
     <tr>
       <th>99</th>
@@ -1606,7 +1606,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_e66d7bf7-6ba1-44ed-8ee5-2561fca92164'>Kelp Canopy Extent - 2014 - NW Calvert Island</a></td>
       <td>2022-03-11</td>
       <td>2026-12-10</td>
-      <td></td>
+      <td><a title='fd691f42-76e9-4e18-80b1-9fb0d6960d95' href='../records/fd691f42-76e9-4e18-80b1-9fb0d6960d95'>1</a></td>
     </tr>
     <tr>
       <th>105</th>
@@ -1861,21 +1861,21 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>44</th>
+      <th>46</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_17396d02-88ff-4240-837b-5d3a45e70ea0'>Water column CO2 system measurements collected during the 2016 National Oceanic and Atmospheric Administration West Coast Ocean Acidification survey (NOAA WCOA2016) from California to British Columbia</a></td>
       <td>2022-01-24</td>
       <td>2026-06-12</td>
       <td></td>
     </tr>
     <tr>
-      <th>45</th>
+      <th>44</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_1c9b7bcd-d3cc-4856-9428-df7abb2149f0'>Mobile Invertebrate Rocky Intertidal Surveys - BC Central Coast - 2016-2018</a></td>
       <td>2022-01-24</td>
       <td>2026-12-10</td>
       <td></td>
     </tr>
     <tr>
-      <th>46</th>
+      <th>45</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_2738ef2b-0c74-422d-a140-082e5f7b3793'>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast - 2018-2019</a></td>
       <td>2022-01-24</td>
       <td>2026-12-10</td>
@@ -2102,8 +2102,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>24</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_3bc02dd8-7654-44f0-8c7c-02739937bdf4'>Seastar & Macroinvertebrate Dynamics - BC Central Coast</a></td>
       <td>2022-01-13</td>
-      <td>2026-12-10</td>
-      <td><a title='98bc62c7-d6a4-42bd-9110-c8021380d8a5' href='../records/98bc62c7-d6a4-42bd-9110-c8021380d8a5'>3</a></td>
+      <td>2026-12-16</td>
+      <td></td>
     </tr>
     <tr>
       <th>25</th>
@@ -2151,7 +2151,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <th>19</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_eb1feb98-b11a-4663-b7ab-2216df8187bd'>Juvenile Salmon Migration Observations from the Hakai Institute Juvenile Salmon Program in the Discovery Islands in British Columbia, Canada in 2020</a></td>
       <td>2021-11-19</td>
-      <td>2026-05-11</td>
+      <td>2026-12-16</td>
       <td><a title='1919ea31-8ac0-4bbb-aa2e-e9121996e41e' href='../records/1919ea31-8ac0-4bbb-aa2e-e9121996e41e'>1</a></td>
     </tr>
     <tr>
@@ -2260,14 +2260,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>2</th>
+      <th>1</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_8b069feb-57fc-4d57-bf5c-761fd7cf0b45'>Surface Seawater and Marine Boundary Layer CO2 Observations from the Kwakshua Channel (KC) Buoy on the Central Coast of British Columbia (Research)</a></td>
       <td>2021-03-31</td>
       <td>2026-09-08</td>
       <td></td>
     </tr>
     <tr>
-      <th>1</th>
+      <th>2</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_b62c3aaa-c3b8-41cb-b035-4da16209f26a'>Seawater Carbon Dioxide (CO2) Content from the Burke-o-Lator pCO2/TCO2 analyzer located at the Hakai Institute’s Quadra Island Field Station, Hyacinthe Bay, BC, Canada (Provisional)</a></td>
       <td>2021-03-31</td>
       <td>2026-06-23</td>
@@ -2302,6 +2302,21 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-16</td>
+      <td>Juvenile Salmon Migration Observations from the Hakai Institute Juvenile Salmon Program in the Discovery Islands in British Columbia, Canada in 2020</td>
+      <td>GitHub release date mismatch: latest release 2023-08-28 is not in the same year as the data reference date (publication 2021-02-01) https://github.com/HakaiInstitute/jsp-data/releases/tag/v1.2.0</td>
+    </tr>
+    <tr>
+      <td>2026-12-16</td>
+      <td>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</td>
+      <td>Metadata mismatch: author 'Hakai Geospatial' in CKAN record not found in DataCite</td>
+    </tr>
+    <tr>
+      <td>2026-12-16</td>
+      <td>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</td>
+      <td>Metadata mismatch: creator 'Hakai Institute' in DataCite not found in CKAN record</td>
+    </tr>
+    <tr>
       <td>2026-12-14</td>
       <td>Data record does not exist anymore: North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory</td>
       <td>Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.: 10.21966/kdhe-hz07</td>
@@ -2313,38 +2328,8 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Seastar & Macroinvertebrate Dynamics - BC Central Coast</td>
-      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_seastarSwaths/releases</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast</td>
-      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_surfgrassInverts/releases</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Surfgrass Community Structure - Length & Density - BC Central Coast</td>
-      <td>GitHub release date mismatch: latest release 2025-03-28 is not in the same year as the data reference date (revision 2024-01-26) https://github.com/HakaiInstitute/nearshore-RI_surfgrassLength/releases</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Data from Manuscript: Parasites of the hermit crab Pagurus hirsutiusculus; distribution, prevalence, and thermal ecology</td>
-      <td>GitHub release date mismatch: latest release 2026-09-03 is not in the same year as the data reference date (publication 2025-11-19) https://github.com/HakaiInstitute/hermitcrabparasites_abbott/releases/latest</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
       <td>Hakai Place Names Service - Coastal British Columbia - Canada</td>
       <td>Metadata mismatch: author 'GeoBC Branch' in CKAN record not found in DataCite</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</td>
-      <td>Metadata mismatch: author 'Hakai Geospatial' in CKAN record not found in DataCite</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</td>
-      <td>Metadata mismatch: creator 'Hakai Institute' in DataCite not found in CKAN record</td>
     </tr>
     <tr>
       <td>2026-12-10</td>
@@ -2353,23 +2338,18 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Seastar & Macroinvertebrate Dynamics - BC Central Coast</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2025'</td>
+      <td>Kelp Canopy Extent - 2014 - NW Calvert Island</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/63rs-yt91' (Continues) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Surfgrass Community Structure - Length & Density - BC Central Coast</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2025'</td>
+      <td>Kelp Canopy Extent 2006 - NW Calvert Island</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/63rs-yt91' (IsContinuedBy) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2025'</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Data from Manuscript: Parasites of the hermit crab Pagurus hirsutiusculus; distribution, prevalence, and thermal ecology</td>
-      <td>Metadata mismatch: publication year CKAN='2025' | DataCite='2026'</td>
+      <td>Kelp Canopy Extent - 2015 - NW Calvert Island - British Columbia - Canada</td>
+      <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/agnf-hj89' (Continues) in DataCite not found in CKAN</td>
     </tr>
     <tr>
       <td>2026-12-10</td>
@@ -2378,48 +2358,13 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
     </tr>
     <tr>
       <td>2026-12-10</td>
-      <td>Surfgrass Communities - Motile Invertebrate Surveys - BC Central Coast</td>
-      <td>Metadata mismatch: version CKAN='2.1.0' | DataCite='2.2.0'</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Surfgrass Community Structure - Length & Density - BC Central Coast</td>
-      <td>Metadata mismatch: version CKAN='3.1.0' | DataCite='3.2.0'</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Seastar & Macroinvertebrate Dynamics - BC Central Coast</td>
-      <td>Metadata mismatch: version CKAN='3.1.0' | DataCite='3.2.1'</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Sea surface temperature data in False Creek, British Columbia</td>
-      <td>Resource GitHub repository is not under the HakaiInstitute organization: http://github.com/HakaiInstitute/bioblitz-2022-false-creek-sensor-data/releases/latest</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>Rocky Subtidal Fish and Invertebrate Community Surveys from the Central Coast of BC</td>
-      <td>Resource GitHub repository is not under the HakaiInstitute organization: http://github.com/HakaiInstitute/rocky-subtidal-fish-invertebrate/releases/latest</td>
-    </tr>
-    <tr>
-      <td>2026-12-10</td>
-      <td>USGS Glacier Mapping - 2023 - Hakai Airborne Coastal Observatory</td>
-      <td>Resource is also listed as a Related Work: https://drive.google.com/file/d/1darjhrdMVVZESNy0D_8aRbos95RkUfjR/view?usp=drive_link</td>
+      <td>Kelp Canopy Extent 2012 - NW Calvert Island</td>
+      <td>Metadata mismatch: related work '10.21966/q0wm-zk34' in CKAN not found in DataCite</td>
     </tr>
     <tr>
       <td>2026-12-03</td>
       <td>Freezing seawater samples alters eDNA community composition and richness</td>
       <td>Broken link (429): https://doi.org/10.64898/2026.11.13.764904</td>
-    </tr>
-    <tr>
-      <td>2026-11-26</td>
-      <td>Data for Paper: Effect of environmental DNA sampling resolution in detecting nearshore fish biodiversity compared to capture surveys</td>
-      <td>GitHub release date mismatch: latest release 2023-11-21 is not in the same year as the data reference date (publication 2024-10-14) https://github.com/hakaiinstitute/calvert_12S_methods_2018-2020</td>
-    </tr>
-    <tr>
-      <td>2026-11-26</td>
-      <td>Data for Paper: Effect of environmental DNA sampling resolution in detecting nearshore fish biodiversity compared to capture surveys</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2023'</td>
     </tr>
     <tr>
       <td>2026-10-29</td>
@@ -2447,14 +2392,9 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>Broken link (404): https://doi.org/10.21966/ekwk-r335</td>
     </tr>
     <tr>
-      <td>2026-10-16</td>
-      <td>Data for Paper: Detection differences between eDNA and mid-water trawls are driven by fish biomass and habitat preferences</td>
-      <td>GitHub release date mismatch: latest release 2023-10-05 is not in the same year as the data reference date (publication 2024-07-14) https://github.com/hakaiInstitute/trawl_eDNA_methods</td>
-    </tr>
-    <tr>
-      <td>2026-10-16</td>
-      <td>Data for Paper: Detection differences between eDNA and mid-water trawls are driven by fish biomass and habitat preferences</td>
-      <td>Metadata mismatch: publication year CKAN='2024' | DataCite='2023'</td>
+      <td>2026-10-19</td>
+      <td>Observations from the 2024 Hakai Quadra Island Bioblitz</td>
+      <td>Broken link (429): https://www.youtube.com/watch?v=1Jq7LHuBDN4</td>
     </tr>
     <tr>
       <td>2026-10-06</td>
@@ -2527,11 +2467,6 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>GitHub release date mismatch: latest release 2022-09-02 is not in the same year as the data reference date (publication 2019-12-25) https://github.com/HakaiInstitute/RatingCurve</td>
     </tr>
     <tr>
-      <td>2026-05-11</td>
-      <td>Juvenile Salmon Migration Observations from the Hakai Institute Juvenile Salmon Program in the Discovery Islands in British Columbia, Canada in 2020</td>
-      <td>GitHub release date mismatch: latest release 2023-08-28 is not in the same year as the data reference date (publication 2021-02-01) https://github.com/HakaiInstitute/jsp-data/releases/tag/v1.2.0</td>
-    </tr>
-    <tr>
       <td>2025-05-16</td>
       <td>iTrack Oysters September 2023 Experiment - Environmental and Oyster Health Data</td>
       <td>Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-itracksept2023 returned status_code=404</td>
@@ -2540,16 +2475,6 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>2025-05-08</td>
       <td>Calliarthron 2023 Experiment - Environmental Data</td>
       <td>Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-calliarthron2023 returned status_code=404</td>
-    </tr>
-    <tr>
-      <td>2024-06-27</td>
-      <td>Genetic Stock Identification of Juvenile Sockeye Salmon Captured in the Discovery Islands and Johnstone Strait BC, Canada</td>
-      <td>GitHub release date mismatch: latest release 2024-01-18 is not in the same year as the data reference date (revision 2023-01-18) https://github.com/HakaiInstitute/jsp-gsi/archive/refs/tags/v2.zip</td>
-    </tr>
-    <tr>
-      <td>2024-06-27</td>
-      <td>Genetic Stock Identification of Juvenile Sockeye Salmon Captured in the Discovery Islands and Johnstone Strait BC, Canada</td>
-      <td>Metadata mismatch: publication year CKAN='2023' | DataCite='2024'</td>
     </tr>
   </tbody>
 </table>
