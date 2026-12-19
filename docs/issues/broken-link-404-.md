@@ -16,9 +16,19 @@ This page present the list of all the records associated with the issue: **Broke
   </thead>
   <tbody>
     <tr>
-      <td>2026-12-10</td>
-      <td>Time series of eelgrass (Zostera marina) meadow extent derived from drone surveys, Central Coast, British Columbia</td>
-      <td>Broken link (404): https://doi.org/10.21966/9cbv-ra30</td>
+      <td>2026-12-17</td>
+      <td>Kelp Canopy Extent 2016 - NW Calvert Island, British Columbia, Canada</td>
+      <td>Broken link (404): http://www.env.gov.bc.ca/omfd/reports/Kelp2007-HakaiPass.pdf</td>
+    </tr>
+    <tr>
+      <td>2026-12-17</td>
+      <td>Crab Thermal Plasticity Experiment 2025 - Environmental and Biological data</td>
+      <td>Broken link (404): https://doi.org/10.21966/ekwk-r335</td>
+    </tr>
+    <tr>
+      <td>2026-12-16</td>
+      <td>Kelp Microbiome Experiment 2025 - Environmental Data</td>
+      <td>Broken link (404): https://doi.org/10.21966/ekwk-r335</td>
     </tr>
     <tr>
       <td>2026-10-29</td>

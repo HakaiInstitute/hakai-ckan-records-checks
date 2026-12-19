@@ -16,7 +16,7 @@ This page present the list of all the records associated with the issue: **Faile
   </thead>
   <tbody>
     <tr>
-      <td>2026-12-14</td>
+      <td>2026-12-17</td>
       <td>Data record does not exist anymore: North Vancouver Island Aerial Survey - 2024 - Airborne Coastal Observatory</td>
       <td>Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.: 10.21966/kdhe-hz07</td>
     </tr>
