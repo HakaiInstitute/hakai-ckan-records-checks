@@ -1,23 +1,23 @@
 ,record_id,message
-0,bd461764-55b0-4c63-935a-5e9d1d5a6fed,Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-itracksept2023 returned status_code=404
 0,f6ad9487-d689-41a3-b610-352224d7759b,GitHub release date mismatch: latest release 2019-02-21 is not in the same year as the data reference date (publication 2018-02-27) https://github.com/HakaiInstitute/juvenile-salmon/releases/tag/npafc_doc
-0,2de051d0-4deb-4d0a-ad22-96fd660e6276,Broken link (429): https://doi.org/10.64898/2026.11.13.764904
+0,bd461764-55b0-4c63-935a-5e9d1d5a6fed,Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-itracksept2023 returned status_code=404
 0,1be9154a-1497-42eb-8821-b0d63000814c,Broken link (connection error): https://doi.org/10.5194/bg-2017-5
 0,139df6dd-772b-424f-b830-30a5ba6abfc6,Invalid Resource URL: https://github.com/HakaiInstitute/hakai-zooplankton-microscopy-dataset returned status_code=404
-0,c4932b55-1dd8-4f2f-89da-5822056ecc37,Broken link (404): https://doi.org/10.21966/ekwk-r335
-0,8c6f32be-1f60-4fcb-bf8b-a63cbac302f7,GitHub release date mismatch: latest release 2022-09-02 is not in the same year as the data reference date (publication 2019-12-25) https://github.com/HakaiInstitute/RatingCurve
 0,52484120-b46d-4fe7-a32b-af8f85a23f83,Broken link (connection error): https://doi.org/10.5194/bg-18-3029-2021
+0,8c6f32be-1f60-4fcb-bf8b-a63cbac302f7,GitHub release date mismatch: latest release 2022-09-02 is not in the same year as the data reference date (publication 2019-12-25) https://github.com/HakaiInstitute/RatingCurve
+0,c4932b55-1dd8-4f2f-89da-5822056ecc37,Broken link (404): https://doi.org/10.21966/ekwk-r335
 0,4a9b4584-a5ef-4baf-9d4a-bacf8e6a5d1d,ERDDAP data date mismatch: last data point year 2023 is later than the metadata Data Reference Date year(s) [2022] https://catalogue.hakai.org/erddap/tabledap/HakaiRiversInletMooringResearch.html
+0,96b5a7f2-5f23-413a-b060-d268bcff83ba,Broken link (connection error): https://doi.org/10.25921/kmam-ct93
+0,01052da7-2329-45cd-91cd-43ceec33e1c6,Broken link (404): http://www.env.gov.bc.ca/omfd/reports/Kelp2007-HakaiPass.pdf
 0,1e13d2ee-580f-4785-838b-908a449781a3,No funder
 1,1e13d2ee-580f-4785-838b-908a449781a3,Invalid Resource URL: https://github.com/HakaiInstitute/GEM-Kit10-repository/tree/main returned status_code=404
-0,01052da7-2329-45cd-91cd-43ceec33e1c6,Broken link (404): http://www.env.gov.bc.ca/omfd/reports/Kelp2007-HakaiPass.pdf
 0,e4038a43-060b-474e-b6f2-ea68d0081053,Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-calliarthron2023 returned status_code=404
 0,67b81524-e385-439e-9bc1-03bd4652eba6,GitHub release date mismatch: latest release 2022-09-02 is not in the same year as the data reference date (publication 2026-06-26) https://github.com/HakaiInstitute/RatingCurve
+0,c5e60545-c6f2-4945-af0a-21812ba5f0d9,Broken link (429): https://genomegapp.weebly.com
 0,0e92249d-74e1-4253-a8a5-876d08a8ff65,Invalid Resource URL: https://github.com/HakaiInstitute/Biogeochemical-Sampling-of-28-Streams-on-Vancouver-Island returned status_code=404
-0,cb0f4710-d78a-4073-959c-95f874f88711,ERDDAP data date mismatch: last data point year 2025 is later than the metadata Data Reference Date year(s) [2024] https://catalogue.hakai.org/erddap/tabledap/HakaiHPLCResearch.html
 0,bc1133da-5601-4f92-bc53-41be547c936b,Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.: 10.21966/kdhe-hz07
-0,18911dee-9ca0-408b-8999-28da3e3dde7a,Broken link (connection error): https://www2.gov.bc.ca/gov/content/data/geographic-data-services/topographic-data/freshwater
 0,c0613aa1-dd04-4b79-8e07-fd35990d219f,Broken link (404): https://doi.org/10.21966/ekwk-r335
+0,3f883dc6-56ac-42f5-a1d4-6de554a9e63d,Broken link (connection error): https://doi.org/10.25921/8q3v-0k22
 0,abb0b617-3a3e-43ec-b62e-e2918bfc10aa,Metadata mismatch: related work '10.48321/d18s8d' in CKAN not found in DataCite
 1,abb0b617-3a3e-43ec-b62e-e2918bfc10aa,Metadata mismatch: related identifier 'https://drive.google.com/file/d/1MU9-7bIEaKUnevgz_mRYdTDm7j653khG/view?usp=drive_link' (IsDescribedBy) in DataCite not found in CKAN
 0,b0e815da-1b17-404d-8bf6-0bdb4a22d170,Metadata mismatch: related identifier 'https://doi.org/10.21966/nmds-rx42' (IsPartOf) in DataCite not found in CKAN
@@ -25,9 +25,9 @@
 0,613ba2f9-b21d-445f-8eaa-f42950c9350b,ERDDAP data date mismatch: last data point year 2025 is later than the metadata Data Reference Date year(s) [2024] https://catalogue.hakai.org/erddap/tabledap/HakaiWaterPropertiesInstrumentProfileResearch.html
 0,a3b64e3a-3315-4d64-81d8-6e772e44951d,Broken link (404): https://doi.org/10.21966/ekwk-r335
 0,497c564b-a158-49a5-a22f-1372169ab604,Broken link (404): https://doi.org/10.21966/ekwk-r335
+0,cb0f4710-d78a-4073-959c-95f874f88711,ERDDAP data date mismatch: last data point year 2025 is later than the metadata Data Reference Date year(s) [2024] https://catalogue.hakai.org/erddap/tabledap/HakaiHPLCResearch.html
+0,8882a149-fabd-4ecd-98d3-68a2a88aee38,ERDDAP data date mismatch: last data point year 2026 is later than the metadata Data Reference Date year(s) [2024] https://catalogue.hakai.org/erddap/tabledap/HakaiChlorophyllSampleResearch.html
 0,1919ea31-8ac0-4bbb-aa2e-e9121996e41e,GitHub release date mismatch: latest release 2023-08-28 is not in the same year as the data reference date (publication 2021-02-01) https://github.com/HakaiInstitute/jsp-data/releases/tag/v1.2.0
 0,67871f51-9f69-44f6-9206-747e4d2a1553,GitHub release date mismatch: latest release 2022-09-02 is not in the same year as the data reference date (revision 2020-01-18) https://github.com/HakaiInstitute/RatingCurve
 0,9cdf1117-a07a-4fc1-ba03-e69f3e2963fb,Broken link (404): https://doi.org/10.21966/ekwk-r335
 0,ff456916-01f7-4eb0-961f-3658f0b4f39b,GitHub release date mismatch: latest release 2022-09-02 is not in the same year as the data reference date (publication 2026-06-26) https://github.com/HakaiInstitute/RatingCurve
-0,8882a149-fabd-4ecd-98d3-68a2a88aee38,Invalid Resource URL: http://docs.turnerdesigns.com/t2/doc/manuals/998-7210.pdf returned status_code=timeout
-1,8882a149-fabd-4ecd-98d3-68a2a88aee38,ERDDAP data date mismatch: last data point year 2026 is later than the metadata Data Reference Date year(s) [2024] https://catalogue.hakai.org/erddap/tabledap/HakaiChlorophyllSampleResearch.html
