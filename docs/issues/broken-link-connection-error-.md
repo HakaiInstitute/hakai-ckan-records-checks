@@ -17,16 +17,6 @@ This page present the list of all the records associated with the issue: **Broke
   <tbody>
     <tr>
       <td>2026-12-17</td>
-      <td>Surface Seawater and Marine Boundary Layer CO2 Observations from the Kwakshua Channel (KC) Buoy on the Central Coast of British Columbia (Research)</td>
-      <td>Broken link (connection error): https://doi.org/10.25921/8q3v-0k22</td>
-    </tr>
-    <tr>
-      <td>2026-12-17</td>
-      <td>High-resolution time series of surface seawater CO2 content from the OceansAlaska Shellfish Hatchery in Ketchikan, Alaska, USA</td>
-      <td>Broken link (connection error): https://doi.org/10.25921/kmam-ct93</td>
-    </tr>
-    <tr>
-      <td>2026-12-17</td>
       <td>Seawater Inorganic Carbonate System Measurements and Derived Parameters from Bottle Samples and Corresponding CTD Measurements Collected in Bute, Knight, and Toba Inlets Between June 24 and June 27, 2019</td>
       <td>Broken link (connection error): https://doi.org/10.5194/bg-18-3029-2021</td>
     </tr>
