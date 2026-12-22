@@ -16,9 +16,9 @@ This page present the list of all the records associated with the issue: **Broke
   </thead>
   <tbody>
     <tr>
-      <td>2026-09-28</td>
-      <td>Environmental DNA survey of Calvert Island, British Columbia, 2021</td>
-      <td>Broken link (429): https://genomegapp.weebly.com</td>
+      <td>2026-12-03</td>
+      <td>Freezing seawater samples alters eDNA community composition and richness</td>
+      <td>Broken link (429): https://doi.org/10.64898/2026.11.13.764904</td>
     </tr>
   </tbody>
 </table>
