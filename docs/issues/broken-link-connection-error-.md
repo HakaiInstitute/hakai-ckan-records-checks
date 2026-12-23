@@ -16,14 +16,9 @@ This page present the list of all the records associated with the issue: **Broke
   </thead>
   <tbody>
     <tr>
-      <td>2026-12-17</td>
-      <td>Seawater Inorganic Carbonate System Measurements and Derived Parameters from Bottle Samples and Corresponding CTD Measurements Collected in Bute, Knight, and Toba Inlets Between June 24 and June 27, 2019</td>
-      <td>Broken link (connection error): https://doi.org/10.5194/bg-18-3029-2021</td>
-    </tr>
-    <tr>
-      <td>2026-07-17</td>
-      <td>Aquatic carbon flux data package for Oliver et al. 2017</td>
-      <td>Broken link (connection error): https://doi.org/10.5194/bg-2017-5</td>
+      <td>2026-07-28</td>
+      <td>LiDAR-based Ecosystem Classification for Calvert Island</td>
+      <td>Broken link (connection error): https://www2.gov.bc.ca/gov/content/data/geographic-data-services/topographic-data/freshwater</td>
     </tr>
   </tbody>
 </table>
