@@ -400,7 +400,7 @@
 <script>
 (function waitForPlotly() {
   if (typeof Plotly !== 'undefined') {
-    var fig = {"data": [{"hovertemplate": "Number of Records with Issue=%{text}<br>message=%{y}<extra></extra>", "legendgroup": "", "marker": {"color": "#AA2026", "pattern": {"shape": ""}}, "name": "", "orientation": "h", "showlegend": false, "text": [1.0, 1.0, 1.0, 2.0, 5.0, 5.0, 6.0, 6.0], "textposition": "outside", "x": [1, 1, 1, 2, 5, 5, 6, 6], "xaxis": "x", "y": ["Broken link (429)", "Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.", "No funder", "Metadata mismatch", "Invalid Resource URL", "ERDDAP data date mismatch", "Broken link (404)", "GitHub release date mismatch"], "yaxis": "y", "type": "bar", "cliponaxis": false}], "layout": {"template": {"data": {"scatter": [{"type": "scatter"}]}}, "xaxis": {"anchor": "y", "domain": [0.0, 1.0], "title": {"text": "Number of Records with Issue"}, "tickformat": "d"}, "yaxis": {"anchor": "x", "domain": [0.0, 1.0], "title": {}, "tickfont": {"size": 10}, "linecolor": "black", "automargin": true}, "legend": {"tracegroupgap": 0}, "margin": {"t": 20, "l": 0, "r": 60, "b": 40}, "barmode": "relative", "plot_bgcolor": "rgba(0,0,0,0)", "paper_bgcolor": "rgba(0,0,0,0)", "showlegend": false}};
+    var fig = {"data": [{"hovertemplate": "Number of Records with Issue=%{text}<br>message=%{y}<extra></extra>", "legendgroup": "", "marker": {"color": "#AA2026", "pattern": {"shape": ""}}, "name": "", "orientation": "h", "showlegend": false, "text": [1.0, 1.0, 1.0, 1.0, 2.0, 5.0, 5.0, 6.0, 6.0], "textposition": "outside", "x": [1, 1, 1, 1, 2, 5, 5, 6, 6], "xaxis": "x", "y": ["Broken link (429)", "Broken link (connection error)", "Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.", "No funder", "Metadata mismatch", "Invalid Resource URL", "ERDDAP data date mismatch", "Broken link (404)", "GitHub release date mismatch"], "yaxis": "y", "type": "bar", "cliponaxis": false}], "layout": {"template": {"data": {"scatter": [{"type": "scatter"}]}}, "xaxis": {"anchor": "y", "domain": [0.0, 1.0], "title": {"text": "Number of Records with Issue"}, "tickformat": "d"}, "yaxis": {"anchor": "x", "domain": [0.0, 1.0], "title": {}, "tickfont": {"size": 10}, "linecolor": "black", "automargin": true}, "legend": {"tracegroupgap": 0}, "margin": {"t": 20, "l": 0, "r": 60, "b": 40}, "barmode": "relative", "plot_bgcolor": "rgba(0,0,0,0)", "paper_bgcolor": "rgba(0,0,0,0)", "showlegend": false}};
     var el = document.getElementById('issue-distribution-chart');
     Plotly.newPlot(el, fig.data, fig.layout, {responsive: true}).then(function() {
       el.on('plotly_click', function(data) {
@@ -427,210 +427,210 @@
 </thead>
 <tbody>
 <tr>
-<th>319</th>
+<th>320</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_291b98a4-d868-462c-852a-d6cf79ecf6ce">Time series of surface kelp canopy area derived from remotely piloted aerial systems (RPAS, or drone) surveys, Central Coast, British Columbia</a></td>
 <td>2026-12-17</td>
 <td>2026-12-18</td>
 <td></td>
 </tr>
 <tr>
-<th>320</th>
+<th>321</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_7241811a-f75c-469f-baa2-ad769d6c75cd">Kelp Canopy Extent 2016 - NW Calvert Island, British Columbia, Canada</a></td>
 <td>2026-12-17</td>
 <td>2026-12-17</td>
 <td><a href="../records/01052da7-2329-45cd-91cd-43ceec33e1c6" title="01052da7-2329-45cd-91cd-43ceec33e1c6">1</a></td>
 </tr>
 <tr>
-<th>321</th>
+<th>322</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_a3df254c-44a4-4047-a03b-b90bd99b68aa">Crab Thermal Plasticity Experiment 2025 - Environmental and Biological data</a></td>
 <td>2026-12-17</td>
 <td>2026-12-17</td>
 <td><a href="../records/c0613aa1-dd04-4b79-8e07-fd35990d219f" title="c0613aa1-dd04-4b79-8e07-fd35990d219f">1</a></td>
 </tr>
 <tr>
-<th>322</th>
+<th>323</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_d3924913-05c6-40e1-9d97-c1b3e90e7dd9">Kelp Microbiome Experiment 2025 - Environmental Data</a></td>
 <td>2026-12-17</td>
 <td>2026-12-16</td>
 <td><a href="../records/497c564b-a158-49a5-a22f-1372169ab604" title="497c564b-a158-49a5-a22f-1372169ab604">1</a></td>
 </tr>
 <tr>
-<th>317</th>
+<th>318</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_9fef8b49-7e30-4d79-802c-2a965a8f953d">Spatial extent of surface canopy kelp derived from fixed-wing surveys (2020), North Vancouver Island, British Columbia, Canada</a></td>
 <td>2026-12-14</td>
 <td>2026-12-08</td>
 <td></td>
 </tr>
 <tr>
-<th>318</th>
+<th>319</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_f815a700-c943-4d6f-afeb-a4854ad10cfc">Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024), North Vancouver Island, British Columbia, Canada</a></td>
 <td>2026-12-14</td>
 <td>2026-12-08</td>
 <td></td>
 </tr>
 <tr>
-<th>316</th>
+<th>317</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_3c8efc65-f4a8-4089-8f19-f30a72a5b1fe">Kelp canopy area time series derived from Planet satellite imagery (3 m) British Columbia, Canada</a></td>
 <td>2026-12-09</td>
 <td>2026-12-09</td>
 <td></td>
 </tr>
 <tr>
-<th>315</th>
+<th>316</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_5843a289-2c88-4253-bed8-25b5b58b1d79">Spatial extent of surface canopy kelp derived from fixed-wing surveys (2022), Central Coast, British Columbia, Canada</a></td>
 <td>2026-12-07</td>
 <td>2026-12-10</td>
 <td></td>
 </tr>
 <tr>
-<th>313</th>
+<th>314</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_3802d5c7-b0db-4792-bed9-af49b0727cce">Seawater Inorganic Carbonate System Measurements and Derived Parameters from Bottle Samples and Corresponding CTD Measurements Collected in Bute, Knight, and Toba Inlets Between June 24 and June 27, 2019</a></td>
 <td>2026-12-03</td>
 <td>2026-12-17</td>
 <td></td>
 </tr>
 <tr>
-<th>314</th>
+<th>315</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_78686602-1aa9-4246-8a24-915471fe4255">Spatial extent of surface canopy kelp derived from fixed-wing surveys (2025), North Coast, British Columbia, Canada</a></td>
 <td>2026-12-03</td>
 <td>2026-12-10</td>
 <td></td>
 </tr>
 <tr>
-<th>312</th>
+<th>313</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_0bdcc00f-973e-4831-a6e2-38e710574b26">Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout Coastal BC (Research)</a></td>
 <td>2026-12-02</td>
 <td>2026-12-08</td>
 <td></td>
 </tr>
 <tr>
-<th>311</th>
+<th>312</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_f102e1a1-3066-4c98-a71b-de8b534da4b4">Seawater Carbon Dioxide (CO2) Content from the SuperCO2 System in the Pacific Ecosystem Autonomous Research Laboratory, Bamfield Marine Sciences Centre, BC, Canada (Research)</a></td>
 <td>2026-12-01</td>
 <td>2026-12-17</td>
 <td></td>
 </tr>
 <tr>
-<th>309</th>
+<th>310</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_59b61363-6283-428f-bcad-27553fdb3549">Pacific eDNA Coastal Observatory (PECO)</a></td>
 <td>2026-11-26</td>
 <td>2026-11-26</td>
 <td></td>
 </tr>
 <tr>
-<th>310</th>
+<th>311</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_789a8909-d7de-45d7-987e-0de1f4186dfd">Data for Paper: Effect of environmental DNA sampling resolution in detecting nearshore fish biodiversity compared to capture surveys</a></td>
 <td>2026-11-26</td>
 <td>2026-12-16</td>
 <td></td>
 </tr>
 <tr>
-<th>308</th>
+<th>309</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_6231af54-b405-4b6b-bfb9-4d9fe8ad247d">The Quadra Biomarathon: Year-round eDNA samples from Quadra Island, BC (2020-2023)</a></td>
 <td>2026-11-17</td>
 <td>2026-12-04</td>
 <td></td>
 </tr>
 <tr>
-<th>305</th>
+<th>306</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_244b5915-0ccf-4fab-9720-d2ac9394a27b">LiDAR Dataset - Calvert Island - 2012 &amp; 2014 - British Columbia - Canada</a></td>
 <td>2026-10-28</td>
 <td>2026-10-28</td>
 <td></td>
 </tr>
 <tr>
-<th>306</th>
+<th>307</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_70568978-7011-4ebf-8857-c5fd538ab0e1">Bathymetric Survey of the Fraser River - 2023</a></td>
 <td>2026-10-28</td>
 <td>2026-12-10</td>
 <td></td>
 </tr>
 <tr>
-<th>307</th>
+<th>308</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_a8f45d4f-6e6b-4cce-a92d-28e8924148b7">Phytoplankton and zooplankton observations from coastal British Columbia, Canada, and Southeast Alaska, United States</a></td>
 <td>2026-10-28</td>
 <td>2026-12-17</td>
 <td></td>
 </tr>
 <tr>
-<th>304</th>
+<th>305</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_d1bde732-9401-4cd9-9e4a-2e5b02a69ad2">Parasitism of an intertidal foundation species: Allometric scaling and environmental constraints on trematode distribution in barnacles across biological scales</a></td>
 <td>2026-10-27</td>
 <td>2026-10-29</td>
 <td><a href="../records/a3b64e3a-3315-4d64-81d8-6e772e44951d" title="a3b64e3a-3315-4d64-81d8-6e772e44951d">1</a></td>
 </tr>
 <tr>
-<th>303</th>
+<th>304</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_f622773a-3ac2-4d91-bc4d-7286c7324434">Genetic evidence for the presence of Maritrema gratiosum in the Northeast Pacific</a></td>
 <td>2026-10-26</td>
 <td>2026-10-26</td>
 <td><a href="../records/9cdf1117-a07a-4fc1-ba03-e69f3e2963fb" title="9cdf1117-a07a-4fc1-ba03-e69f3e2963fb">1</a></td>
 </tr>
 <tr>
-<th>302</th>
+<th>303</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_6795d6e1-cca7-484c-b5f3-0eff351b91df">Observations from the 2024 Hakai Quadra Island Bioblitz</a></td>
 <td>2026-10-19</td>
 <td>2026-10-19</td>
 <td></td>
 </tr>
 <tr>
-<th>301</th>
+<th>302</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_377d68a4-59d3-4026-8f1e-3c754a7bc1f4">The Integrated Coastal Observatory 1.0</a></td>
 <td>2026-10-13</td>
 <td>2026-10-16</td>
 <td></td>
 </tr>
 <tr>
-<th>299</th>
+<th>300</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_290a0bb2-ddcb-4150-be33-0c0eaa2fa243">Freezing seawater samples alters eDNA community composition and richness</a></td>
 <td>2026-10-08</td>
 <td>2026-12-03</td>
 <td><a href="../records/2de051d0-4deb-4d0a-ad22-96fd660e6276" title="2de051d0-4deb-4d0a-ad22-96fd660e6276">1</a></td>
 </tr>
 <tr>
-<th>300</th>
+<th>301</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_94d216e4-79b5-49cd-a940-bdaecaaa674a">Vertical water property profiles from ship-based casts and autonomous profilers in coastal British Columbia, Canada</a></td>
 <td>2026-10-08</td>
 <td>2026-12-17</td>
 <td></td>
 </tr>
 <tr>
-<th>298</th>
+<th>299</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_741bd412-6387-4dcd-8d61-7046b949f406">Global Eutrophication Monitoring Dataset of Trinidad and Tobago</a></td>
 <td>2026-10-06</td>
 <td>2026-12-17</td>
 <td><a href="../records/1e13d2ee-580f-4785-838b-908a449781a3" title="1e13d2ee-580f-4785-838b-908a449781a3">2</a></td>
 </tr>
 <tr>
-<th>296</th>
+<th>297</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_da232383-781d-4852-8542-cf0cb8aa5f26">Data for Paper: Detection differences between eDNA and mid-water trawls are driven by fish biomass and habitat preferences</a></td>
 <td>2026-10-05</td>
 <td>2026-12-16</td>
 <td></td>
 </tr>
 <tr>
-<th>297</th>
+<th>298</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_e5e61f93-db9b-48d0-b779-45e73fabfd0a">High Resolution Coastal Carbon Monitoring in the Northeast Pacific</a></td>
 <td>2026-10-05</td>
 <td>2026-12-17</td>
 <td></td>
 </tr>
 <tr>
-<th>295</th>
+<th>296</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_ac765dbb-8e47-415d-8685-d9090946b86b">Marine invertebrate DNA Barcodes from Quadra Island, BC (Biomarathon)</a></td>
 <td>2026-09-21</td>
 <td>2026-11-12</td>
 <td></td>
 </tr>
 <tr>
-<th>294</th>
+<th>295</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_aeb30028-a7eb-462e-ac0f-6c5fe101d4a2">DNA Metabarcoding Captures Temporal and Vertical Dynamics of Mesozooplankton Communities</a></td>
 <td>2026-09-17</td>
 <td>2026-09-17</td>
 <td></td>
 </tr>
 <tr>
-<th>293</th>
+<th>294</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_b922699f-69b6-4d63-b538-7c290086a408">BC Estuary Water Quality Monitoring Data - Quw'utsun/Xwulqw'selu River Estuary (Provisional)</a></td>
 <td>2026-09-15</td>
 <td>2026-09-23</td>
@@ -737,6 +737,13 @@
 <tr>
 <th>292</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_e9b72149-8cf1-4000-ae3e-6b29ad60b078">BC Estuary Water Quality Monitoring Data - Malksope River Estuary (Provisional)</a></td>
+<td>2026-09-11</td>
+<td>2026-09-23</td>
+<td></td>
+</tr>
+<tr>
+<th>293</th>
+<td><a href="https://catalogue.hakai.org/dataset/ca-cioos_ed84df74-5a2d-4a7d-87c8-a7b93f11088e">BC Estuary Water Quality Monitoring Data - Nalaxdlala River Estuary (Provisional)</a></td>
 <td>2026-09-11</td>
 <td>2026-09-23</td>
 <td></td>
@@ -1722,14 +1729,14 @@
 <td></td>
 </tr>
 <tr>
-<th>116</th>
+<th>117</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_0e446321-34f3-4d5a-8c7d-79c89eb76373">Stream temperature time-series – Calvert Island – 2013 - 2019</a></td>
 <td>2022-03-29</td>
 <td>2026-07-17</td>
 <td></td>
 </tr>
 <tr>
-<th>117</th>
+<th>116</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_0e4f324c-6498-4c89-9e19-f2f9f474a1df">LiDAR-derived Drainage Network for Calvert Island - British Columbia - Canada</a></td>
 <td>2022-03-29</td>
 <td>2026-07-17</td>
@@ -1831,7 +1838,7 @@
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_9e61819e-8385-41d2-a5c5-0e2f37c522ef">LiDAR-based Ecosystem Classification for Calvert Island</a></td>
 <td>2022-03-29</td>
 <td>2026-07-28</td>
-<td></td>
+<td><a href="../records/18911dee-9ca0-408b-8999-28da3e3dde7a" title="18911dee-9ca0-408b-8999-28da3e3dde7a">1</a></td>
 </tr>
 <tr>
 <th>132</th>
@@ -2107,14 +2114,14 @@
 <td></td>
 </tr>
 <tr>
-<th>85</th>
+<th>84</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_6ae1b131-d903-44ca-92a9-64cf6487ddc2">Geology - Calvert Island</a></td>
 <td>2022-03-02</td>
 <td>2026-12-10</td>
 <td></td>
 </tr>
 <tr>
-<th>84</th>
+<th>85</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_94cdfcba-bbd4-4053-8976-75de69460c14">Sea wrack wet to dry biomass calibrations for macroalgae of the Central Coast of British Columbia - 2018</a></td>
 <td>2022-03-02</td>
 <td>2026-12-10</td>
@@ -2310,14 +2317,14 @@
 <td></td>
 </tr>
 <tr>
-<th>51</th>
+<th>50</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_6c0697e9-7776-4d36-8219-b21ce72fbcc9">Surface water CO2 parameters collected by Alaskan citizens around the northern Gulf of Alaska from April 2015 to August 2017</a></td>
 <td>2022-01-24</td>
 <td>2026-12-17</td>
 <td></td>
 </tr>
 <tr>
-<th>50</th>
+<th>51</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_6d779012-e236-4a03-b11a-a5915f0f4342">Underway surface seawater and marine boundary layer observations made from the Alaska Marine Highway System M/V Columbia from October 2017 to October 2018</a></td>
 <td>2022-01-24</td>
 <td>2026-12-17</td>
@@ -2688,7 +2695,7 @@
 <td></td>
 </tr>
 <tr>
-<th>323</th>
+<th>324</th>
 <td><a href="https://catalogue.hakai.org/dataset/ca-cioos_a161a9c2-6d65-4a0a-aca0-97fe36e6aac9">Late Pleistocene and early Holocene pollen data from northern Vancouver Island, Canada</a></td>
 <td></td>
 <td>2026-10-09</td>
@@ -2797,6 +2804,11 @@
 <td>Broken link (404): https://doi.org/10.21966/ekwk-r335</td>
 </tr>
 <tr>
+<td>2026-07-28</td>
+<td>LiDAR-based Ecosystem Classification for Calvert Island</td>
+<td>Broken link (connection error): https://www2.gov.bc.ca/gov/content/data/geographic-data-services/topographic-data/freshwater</td>
+</tr>
+<tr>
 <td>2026-07-13</td>
 <td>Watersheds Stream Stations Timeseries, Calvert and Hecate Islands, BC, Canada (Provisional)</td>
 <td>GitHub release date mismatch: latest release 2022-09-02 is not in the same year as the data reference date (publication 2026-06-26) https://github.com/HakaiInstitute/RatingCurve</td>
@@ -2890,7 +2902,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 22, 2026 03:03:07 UTC">December 22, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 23, 2026 03:04:00 UTC">December 23, 2026</span>
   </span>
 
     
@@ -2900,7 +2912,7 @@
     <span class="md-icon" title="Created">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 21, 2026 03:03:17 UTC">December 21, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 22, 2026 03:03:07 UTC">December 22, 2026</span>
   </span>
 
     
