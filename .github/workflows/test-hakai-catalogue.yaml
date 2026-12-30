@@ -8,7 +8,8 @@ on:
     branches:
       - main
   schedule:
-    - cron: "0 3 * * *"
+    # Weekly, Mondays at 00:00 UTC
+    - cron: "0 0 * * 1"
   workflow_dispatch:
 
 jobs:
@@ -17,6 +18,7 @@ jobs:
 
     permissions:
       contents: write
+      issues: write
 
     env:
       VERSION: ${{ github.head_ref || github.ref_name }}
@@ -35,6 +37,14 @@ jobs:
 
       - name: Install dependencies
         run: uv sync --group dev
+
+      # The checkout contains the previous run's results (each run commits them), so
+      # keep a copy to compare against once the checker has overwritten the originals.
+      - if: (github.event_name != 'pull_request' && github.event_name != 'push')
+        name: Save previous results
+        run: |
+          mkdir -p "$RUNNER_TEMP/previous"
+          cp docs/issues_list.csv docs/catalog_summary.csv "$RUNNER_TEMP/previous/" || true
 
       - if: (github.event_name != 'pull_request' && github.event_name != 'push')
         name: Run Hakai CKAN Record Checks
@@ -58,3 +68,22 @@ jobs:
           uv run mike set-default main
           git push origin gh-pages --force
 
+
+      # Runs after the site is deployed so the dashboard link in the issue is live.
+      - if: (github.event_name != 'pull_request' && github.event_name != 'push')
+        name: Create summary issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${VERSION//\//-}"
+          python3 .github/scripts/summarize_changes.py \
+            --previous "$RUNNER_TEMP/previous" \
+            --current docs \
+            --dashboard-url "https://hakaiinstitute.github.io/hakai-ckan-records-checks/${VERSION}/" \
+            --run-url "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" \
+            --mentions "@boshek @fostermh" \
+            --output "$RUNNER_TEMP/issue-body.md"
+          gh issue create \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "CKAN Checker results: $(date -u +%F)" \
+            --body-file "$RUNNER_TEMP/issue-body.md"
