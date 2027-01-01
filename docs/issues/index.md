@@ -12,7 +12,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
 <script>
 (function waitForPlotly() {
   if (typeof Plotly !== 'undefined') {
-    var fig = {"data": [{"hovertemplate": "Number of Records with Issue=%{text}<br>message=%{y}<extra></extra>", "legendgroup": "", "marker": {"color": "#AA2026", "pattern": {"shape": ""}}, "name": "", "orientation": "h", "showlegend": false, "text": [1.0, 1.0, 2.0, 3.0, 5.0, 6.0, 6.0, 7.0], "textposition": "outside", "x": [1, 1, 2, 3, 5, 6, 6, 7], "xaxis": "x", "y": ["Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.", "No funder", "Metadata mismatch", "Broken link (connection error)", "ERDDAP data date mismatch", "Broken link (404)", "GitHub release date mismatch", "Invalid Resource URL"], "yaxis": "y", "type": "bar", "cliponaxis": false}], "layout": {"template": {"data": {"scatter": [{"type": "scatter"}]}}, "xaxis": {"anchor": "y", "domain": [0.0, 1.0], "title": {"text": "Number of Records with Issue"}, "tickformat": "d"}, "yaxis": {"anchor": "x", "domain": [0.0, 1.0], "title": {}, "tickfont": {"size": 10}, "linecolor": "black", "automargin": true}, "legend": {"tracegroupgap": 0}, "margin": {"t": 20, "l": 0, "r": 60, "b": 40}, "barmode": "relative", "plot_bgcolor": "rgba(0,0,0,0)", "paper_bgcolor": "rgba(0,0,0,0)", "showlegend": false}};
+    var fig = {"data": [{"hovertemplate": "Number of Records with Issue=%{text}<br>message=%{y}<extra></extra>", "legendgroup": "", "marker": {"color": "#AA2026", "pattern": {"shape": ""}}, "name": "", "orientation": "h", "showlegend": false, "text": [1.0, 1.0, 2.0, 2.0, 2.0, 5.0, 5.0, 6.0, 6.0], "textposition": "outside", "x": [1, 1, 2, 2, 2, 5, 5, 6, 6], "xaxis": "x", "y": ["Failed to retrieve DOI from dataCite [404] The resource you are looking for doesn't exist.", "No funder", "Metadata mismatch", "Broken link (429)", "Broken link (connection error)", "Invalid Resource URL", "ERDDAP data date mismatch", "Broken link (404)", "GitHub release date mismatch"], "yaxis": "y", "type": "bar", "cliponaxis": false}], "layout": {"template": {"data": {"scatter": [{"type": "scatter"}]}}, "xaxis": {"anchor": "y", "domain": [0.0, 1.0], "title": {"text": "Number of Records with Issue"}, "tickformat": "d"}, "yaxis": {"anchor": "x", "domain": [0.0, 1.0], "title": {}, "tickfont": {"size": 10}, "linecolor": "black", "automargin": true}, "legend": {"tracegroupgap": 0}, "margin": {"t": 20, "l": 0, "r": 60, "b": 40}, "barmode": "relative", "plot_bgcolor": "rgba(0,0,0,0)", "paper_bgcolor": "rgba(0,0,0,0)", "showlegend": false}};
     var el = document.getElementById('issue-distribution-chart');
     Plotly.newPlot(el, fig.data, fig.layout, {responsive: true}).then(function() {
       el.on('plotly_click', function(data) {
@@ -59,14 +59,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_a3df254c-44a4-4047-a03b-b90bd99b68aa'>Crab Thermal Plasticity Experiment 2025 - Environmental and Biological data</a></td>
       <td>2026-12-17</td>
       <td>2026-12-17</td>
-      <td><a title='c0613aa1-dd04-4b79-8e07-fd35990d219f' href='../records/c0613aa1-dd04-4b79-8e07-fd35990d219f'>2</a></td>
+      <td><a title='c0613aa1-dd04-4b79-8e07-fd35990d219f' href='../records/c0613aa1-dd04-4b79-8e07-fd35990d219f'>1</a></td>
     </tr>
     <tr>
       <th>314</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_d3924913-05c6-40e1-9d97-c1b3e90e7dd9'>Kelp Microbiome Experiment 2025 - Environmental Data</a></td>
       <td>2026-12-17</td>
       <td>2026-12-16</td>
-      <td><a title='497c564b-a158-49a5-a22f-1372169ab604' href='../records/497c564b-a158-49a5-a22f-1372169ab604'>2</a></td>
+      <td><a title='497c564b-a158-49a5-a22f-1372169ab604' href='../records/497c564b-a158-49a5-a22f-1372169ab604'>1</a></td>
     </tr>
     <tr>
       <th>309</th>
@@ -185,7 +185,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_6795d6e1-cca7-484c-b5f3-0eff351b91df'>Observations from the 2024 Hakai Quadra Island Bioblitz</a></td>
       <td>2026-10-19</td>
       <td>2026-10-19</td>
-      <td></td>
+      <td><a title='c2718aaa-a372-4133-bcea-074d4f1ccbea' href='../records/c2718aaa-a372-4133-bcea-074d4f1ccbea'>1</a></td>
     </tr>
     <tr>
       <th>293</th>
@@ -199,7 +199,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_290a0bb2-ddcb-4150-be33-0c0eaa2fa243'>Freezing seawater samples alters eDNA community composition and richness</a></td>
       <td>2026-10-08</td>
       <td>2026-12-03</td>
-      <td></td>
+      <td><a title='2de051d0-4deb-4d0a-ad22-96fd660e6276' href='../records/2de051d0-4deb-4d0a-ad22-96fd660e6276'>1</a></td>
     </tr>
     <tr>
       <th>292</th>
@@ -265,14 +265,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>271</th>
+      <th>272</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_2ba57f02-c88b-42b8-8f8c-07cfdeab45d3'>BC Estuary Water Quality Monitoring Data - Kw'a'luxw River Estuary (Provisional)</a></td>
       <td>2026-09-11</td>
       <td>2026-09-23</td>
       <td></td>
     </tr>
     <tr>
-      <th>272</th>
+      <th>271</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_354b5b83-e752-4ffb-a740-d1cdc02ac8c6'>BC Estuary Water Quality Monitoring Data - Dtlaxsiwè River Estuary (Provisional)</a></td>
       <td>2026-09-11</td>
       <td>2026-09-23</td>
@@ -293,14 +293,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>277</th>
+      <th>275</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_81883927-2334-45eb-b1c5-f6deb7add791'>BC Estuary Water Quality Monitoring Data - Conuma River Estuary (Provisional)</a></td>
       <td>2026-09-11</td>
       <td>2026-09-23</td>
       <td></td>
     </tr>
     <tr>
-      <th>275</th>
+      <th>277</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_83a949b4-99be-4a36-a910-0c81946a9bf6'>BC Estuary Water Quality Monitoring Data - Muuyaḥi River Estuary (Provisional)</a></td>
       <td>2026-09-11</td>
       <td>2026-09-23</td>
@@ -1186,7 +1186,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_d049351d-b806-461f-85fb-451f100fd7d6'>Seawater Carbon Dioxide (CO2) Content from the Burke-o-Lator pCO2/TCO2 analyzer located at Sitka Harbor, Sitka, Alaska, USA (Research)</a></td>
       <td>2022-12-01</td>
       <td>2026-12-17</td>
-      <td></td>
+      <td><a title='78b2edef-dab3-47a9-93bb-af63dfcd178d' href='../records/78b2edef-dab3-47a9-93bb-af63dfcd178d'>1</a></td>
     </tr>
     <tr>
       <th>150</th>
@@ -1287,14 +1287,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>116</th>
+      <th>115</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_0e446321-34f3-4d5a-8c7d-79c89eb76373'>Stream temperature time-series – Calvert Island – 2013 - 2019</a></td>
       <td>2022-03-29</td>
       <td>2026-07-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>115</th>
+      <th>116</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_0e4f324c-6498-4c89-9e19-f2f9f474a1df'>LiDAR-derived Drainage Network for Calvert Island - British Columbia - Canada</a></td>
       <td>2022-03-29</td>
       <td>2026-07-17</td>
@@ -1308,7 +1308,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>118</th>
+      <th>119</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_23bc8c35-2e4e-4382-9296-a52d5ea49889'>Discharge Time Series (2013-2017) – Calvert Island</a></td>
       <td>2022-03-29</td>
       <td>2026-06-22</td>
@@ -1322,7 +1322,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>119</th>
+      <th>118</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_26443ab2-964f-4031-a53b-f132434573e8'>Ecosystem Comparison Plots - Calvert Island</a></td>
       <td>2022-03-29</td>
       <td>2026-12-10</td>
@@ -1357,14 +1357,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>125</th>
+      <th>126</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_74f47ab6-a1ca-4aef-9115-cf2baaf87bef'>Dissolved and particulate organic carbon chemistry for freshwater and marine stations from 2014 through 2016 on Calvert and Hecate Islands, British Columbia, Canada</a></td>
       <td>2022-03-29</td>
       <td>2026-12-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>126</th>
+      <th>125</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_765d00bb-beec-486c-bd00-e27f972b7324'>Microbial activity and carbon fluxes in rainforest soil – Tsunami Hill, Calvert Island – June 2015 - April 2016</a></td>
       <td>2022-03-29</td>
       <td>2026-06-04</td>
@@ -1378,14 +1378,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>128</th>
+      <th>129</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_9201118a-b0c4-470f-a76f-396bacc5e93e'>Particulate organic matter composition for freshwater and marine stations from 2015 through 2018 on the Central Coast, British Columbia, Canada</a></td>
       <td>2022-03-29</td>
       <td>2026-12-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>129</th>
+      <th>128</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_97684a5c-9b70-4d8c-854b-9de895d3d71e'>Baseline Limnology of Lakes in the Kwakshua Watersheds of Calvert and Hecate Islands, BC. 2016-2019</a></td>
       <td>2022-03-29</td>
       <td>2026-07-17</td>
@@ -1396,7 +1396,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_9e61819e-8385-41d2-a5c5-0e2f37c522ef'>LiDAR-based Ecosystem Classification for Calvert Island</a></td>
       <td>2022-03-29</td>
       <td>2026-07-28</td>
-      <td><a title='18911dee-9ca0-408b-8999-28da3e3dde7a' href='../records/18911dee-9ca0-408b-8999-28da3e3dde7a'>1</a></td>
+      <td></td>
     </tr>
     <tr>
       <th>131</th>
@@ -1847,35 +1847,35 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td></td>
     </tr>
     <tr>
-      <th>47</th>
+      <th>49</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_3d7d93d0-73be-4c1b-af09-307e60a3576d'>Water column carbonate system measurements from the Pacific Salmon Foundation Citizen Science Program stations from July 2016 to October 2017 in the northern Salish Sea, British Columbia, Canada</a></td>
       <td>2022-01-24</td>
       <td>2026-12-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>48</th>
+      <th>47</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_4624baf9-ec39-4538-83fe-1563511b722c'>High-resolution record of surface seawater CO2 content from June 2017 to April 2019 collected in Sitka Harbor, Alaska, USA</a></td>
       <td>2022-01-24</td>
       <td>2026-12-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>49</th>
+      <th>48</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_48c8f830-f281-4ca1-9a81-ea690e70cb7a'>Water column CO2 system measurements from Hakai Oceanographic station QU39 from January 2016 to December 2017 in northern Salish Sea, British Columbia, Canada</a></td>
       <td>2022-01-24</td>
       <td>2026-12-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>51</th>
+      <th>50</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_6c0697e9-7776-4d36-8219-b21ce72fbcc9'>Surface water CO2 parameters collected by Alaskan citizens around the northern Gulf of Alaska from April 2015 to August 2017</a></td>
       <td>2022-01-24</td>
       <td>2026-12-17</td>
       <td></td>
     </tr>
     <tr>
-      <th>50</th>
+      <th>51</th>
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_6d779012-e236-4a03-b11a-a5915f0f4342'>Underway surface seawater and marine boundary layer observations made from the Alaska Marine Highway System M/V Columbia from October 2017 to October 2018</a></td>
       <td>2022-01-24</td>
       <td>2026-12-17</td>
@@ -2215,7 +2215,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_dd325fc4-033c-4696-b38d-0ac883ad67eb'>Underway Surface Seawater and Marine CO2 Boundary Layer Observations from the M/V Columbia (Research)</a></td>
       <td>2021-06-11</td>
       <td>2026-12-17</td>
-      <td><a title='8bcf556e-26e2-41d4-af2c-2192c0426523' href='../records/8bcf556e-26e2-41d4-af2c-2192c0426523'>1</a></td>
+      <td></td>
     </tr>
     <tr>
       <th>0</th>
@@ -2229,7 +2229,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_8b069feb-57fc-4d57-bf5c-761fd7cf0b45'>Surface Seawater and Marine Boundary Layer CO2 Observations from the Kwakshua Channel (KC) Buoy on the Central Coast of British Columbia (Research)</a></td>
       <td>2021-03-31</td>
       <td>2026-12-17</td>
-      <td><a title='3f883dc6-56ac-42f5-a1d4-6de554a9e63d' href='../records/3f883dc6-56ac-42f5-a1d4-6de554a9e63d'>1</a></td>
+      <td></td>
     </tr>
     <tr>
       <th>2</th>
@@ -2243,7 +2243,7 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td><a href='https://catalogue.hakai.org/dataset/ca-cioos_fe76ef4c-254a-44fe-87bc-052cd3aa9663'>Seawater Carbon Dioxide (CO2) Content from the Burke-o-Lator pCO2/TCO2 analyzer located at the Hakai Institute’s Quadra Island Field Station, Hyacinthe Bay, BC, Canada (Research)</a></td>
       <td>2021-03-31</td>
       <td>2026-12-17</td>
-      <td></td>
+      <td><a title='79433a1f-ec07-4cd5-a31a-8c2c53069085' href='../records/79433a1f-ec07-4cd5-a31a-8c2c53069085'>1</a></td>
     </tr>
     <tr>
       <th>315</th>
@@ -2278,13 +2278,13 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
     </tr>
     <tr>
       <td>2026-12-17</td>
-      <td>Surface Seawater and Marine Boundary Layer CO2 Observations from the Kwakshua Channel (KC) Buoy on the Central Coast of British Columbia (Research)</td>
-      <td>Broken link (connection error): https://doi.org/10.25921/8q3v-0k22</td>
+      <td>Seawater Carbon Dioxide (CO2) Content from the Burke-o-Lator pCO2/TCO2 analyzer located at Sitka Harbor, Sitka, Alaska, USA (Research)</td>
+      <td>Broken link (connection error): https://doi.org/10.25921/9vnv-0g64</td>
     </tr>
     <tr>
       <td>2026-12-17</td>
-      <td>Underway Surface Seawater and Marine CO2 Boundary Layer Observations from the M/V Columbia (Research)</td>
-      <td>Broken link (connection error): https://doi.org/10.25921/jq11-2268</td>
+      <td>Seawater Carbon Dioxide (CO2) Content from the Burke-o-Lator pCO2/TCO2 analyzer located at the Hakai Institute’s Quadra Island Field Station, Hyacinthe Bay, BC, Canada (Research)</td>
+      <td>Broken link (connection error): https://doi.org/10.25921/v5j2-x847</td>
     </tr>
     <tr>
       <td>2026-12-17</td>
@@ -2323,11 +2323,6 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
     </tr>
     <tr>
       <td>2026-12-17</td>
-      <td>Crab Thermal Plasticity Experiment 2025 - Environmental and Biological data</td>
-      <td>Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-CrabThermalPlasticity2025 returned status_code=404</td>
-    </tr>
-    <tr>
-      <td>2026-12-17</td>
       <td>Zooplankton taxonomic abundance and biomass along the BC Coast</td>
       <td>Invalid Resource URL: https://github.com/HakaiInstitute/hakai-zooplankton-microscopy-dataset returned status_code=404</td>
     </tr>
@@ -2347,14 +2342,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>GitHub release date mismatch: latest release 2023-08-28 is not in the same year as the data reference date (publication 2021-02-01) https://github.com/HakaiInstitute/jsp-data/releases/tag/v1.2.0</td>
     </tr>
     <tr>
-      <td>2026-12-16</td>
-      <td>Kelp Microbiome Experiment 2025 - Environmental Data</td>
-      <td>Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-KelpMicrobiome2025 returned status_code=404</td>
-    </tr>
-    <tr>
       <td>2026-12-10</td>
       <td>Extent of Canopy-Forming Kelps, Derived from World View-2, Central Coast, British Columbia</td>
       <td>Metadata mismatch: related identifier 'https://doi.org/10.21966/nmds-rx42' (IsPartOf) in DataCite not found in CKAN</td>
+    </tr>
+    <tr>
+      <td>2026-12-03</td>
+      <td>Freezing seawater samples alters eDNA community composition and richness</td>
+      <td>Broken link (429): https://doi.org/10.64898/2026.11.13.764904</td>
     </tr>
     <tr>
       <td>2026-10-29</td>
@@ -2367,14 +2362,14 @@ This page present a summary of issues detected on the [Hakai Catalogue]().
       <td>Broken link (404): https://doi.org/10.21966/ekwk-r335</td>
     </tr>
     <tr>
+      <td>2026-10-19</td>
+      <td>Observations from the 2024 Hakai Quadra Island Bioblitz</td>
+      <td>Broken link (429): https://www.youtube.com/watch?v=1Jq7LHuBDN4</td>
+    </tr>
+    <tr>
       <td>2026-08-25</td>
       <td>Comparing invertebrate and seaweed diversity in kelp forests and urchin barrens in Owen Bay, British Columbia, using Autonomous Reef Monitoring Structures (ARMS)</td>
       <td>Broken link (404): https://doi.org/10.21966/ekwk-r335</td>
-    </tr>
-    <tr>
-      <td>2026-07-28</td>
-      <td>LiDAR-based Ecosystem Classification for Calvert Island</td>
-      <td>Broken link (connection error): https://www2.gov.bc.ca/gov/content/data/geographic-data-services/topographic-data/freshwater</td>
     </tr>
     <tr>
       <td>2026-07-13</td>

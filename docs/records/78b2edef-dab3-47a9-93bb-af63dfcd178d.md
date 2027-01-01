@@ -18,9 +18,9 @@ hide:
   
 </div>
 
-| Issue                                                                                                                 |
-|:----------------------------------------------------------------------------------------------------------------------|
-| Invalid Resource URL: https://catalogue.hakai.org/erddap/tabledap/HakaiSitkaBoLResearch.html returned status_code=429 |
+| Issue                                                              |
+|:-------------------------------------------------------------------|
+| Broken link (connection error): https://doi.org/10.25921/9vnv-0g64 |
 
 <script>
    document.addEventListener("DOMContentLoaded", function() {

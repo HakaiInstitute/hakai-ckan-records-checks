@@ -22,18 +22,8 @@ This page present the list of all the records associated with the issue: **Inval
     </tr>
     <tr>
       <td>2026-12-17</td>
-      <td>Crab Thermal Plasticity Experiment 2025 - Environmental and Biological data</td>
-      <td>Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-CrabThermalPlasticity2025 returned status_code=404</td>
-    </tr>
-    <tr>
-      <td>2026-12-17</td>
       <td>Zooplankton taxonomic abundance and biomass along the BC Coast</td>
       <td>Invalid Resource URL: https://github.com/HakaiInstitute/hakai-zooplankton-microscopy-dataset returned status_code=404</td>
-    </tr>
-    <tr>
-      <td>2026-12-16</td>
-      <td>Kelp Microbiome Experiment 2025 - Environmental Data</td>
-      <td>Invalid Resource URL: https://github.com/HakaiInstitute/hakai-wetlab-KelpMicrobiome2025 returned status_code=404</td>
     </tr>
     <tr>
       <td>2026-06-22</td>
